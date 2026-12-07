@@ -126,13 +126,23 @@
         adding minus to printed report
         intentionaly in separate view form other fields,
         so you can customize company report by deactivating view with main fileds.
+        negative lines (e.g. advance deduction) are printed without minus on refund.
+        core spans are only hidden (not replaced), so other views can still locate them.
         -->
 
+        <xpath expr="//span[@t-field='line.quantity']" position="attributes">
+            <attribute name="t-if" add="not (o.move_type == 'out_refund' and o.company_id.account_fiscal_country_id.code == 'HR' and line.quantity &lt; 0)" separator=" and "/>
+        </xpath>
         <xpath expr="//span[@t-field='line.quantity']" position="before">
-            <span t-if="o.move_type == 'out_refund' and o.company_id.account_fiscal_country_id.code == 'HR'">- </span>
+            <span t-if="o.move_type == 'out_refund' and o.company_id.account_fiscal_country_id.code == 'HR' and line.quantity &gt; 0">- </span>
+            <span t-if="o.move_type == 'out_refund' and o.company_id.account_fiscal_country_id.code == 'HR' and line.quantity &lt; 0" t-out="abs(line.quantity)" t-options="{'widget': 'float', 'decimal_precision': 'Product Unit of Measure'}"/>
+        </xpath>
+        <xpath expr="//span[@t-field='line.price_subtotal']" position="attributes">
+            <attribute name="t-if" add="not (o.move_type == 'out_refund' and o.company_id.account_fiscal_country_id.code == 'HR' and line.price_subtotal &lt; 0)" separator=" and "/>
         </xpath>
         <xpath expr="//span[@t-field='line.price_subtotal']" position="before">
-            <span t-if="o.move_type == 'out_refund' and o.company_id.account_fiscal_country_id.code == 'HR'">- </span>
+            <span t-if="o.move_type == 'out_refund' and o.company_id.account_fiscal_country_id.code == 'HR' and line.price_subtotal &gt; 0">- </span>
+            <span t-if="o.move_type == 'out_refund' and o.company_id.account_fiscal_country_id.code == 'HR' and line.price_subtotal &lt; 0" class="text-nowrap" t-out="abs(line.price_subtotal)" t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"/>
         </xpath>
     </template>
 </odoo>

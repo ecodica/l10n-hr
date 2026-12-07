@@ -478,32 +478,32 @@ class FiscalFiscalMixin(models.AbstractModel):
         )
         pdv_iznos = racun.Pdv and sum([float(porez.Iznos) for porez in racun.Pdv.Porez]) or 0.0
         pnp_iznos = racun.Pnp and sum([float(porez.Iznos) for porez in racun.Pnp.Porez]) or 0.0
-        # NOTE: ako je ukupni iznos računa negativan tada je negativna i osnovica računa
         # NOTE: ako tvrtka nije u sustava PDV_a, tada j iznos racuna jednak ukupnom iznosu racuna
         if not racun.USustPdv:
             racun_osnovica = float(racun.IznosUkupno)
-        amount_untaxed = (
-            round(float(racun.IznosUkupno),self.currency_id.decimal_places) < 0 and
-            self.amount_untaxed * (-1) or
-            self.amount_untaxed)
+        # NOTE: osnovica s predznakom (negativna za odobrenja) kao i osnovica na fisk računu,
+        # ne ovisi o predznaku ukupnog iznosa (npr. odobrenje s ukupnim iznosom 0)
+        amount_untaxed = self.amount_untaxed_signed
+        # NOTE: svi uspoređeni iznosi su u valuti tvrtke
+        precision = self.company_currency_id.decimal_places
         # NOTE: provjera da li iznos poreza na fisk racunu odgovora iznosu odoo poreza
         tax_amount = sum(self.line_ids.filtered(
             lambda l: l.display_type == 'tax' and l.tax_line_id.l10n_hr_fiskal_type == 'Pdv').mapped('balance')) * (-1)
-        if float_compare(pdv_iznos, tax_amount, precision_digits=self.currency_id.decimal_places):
-            _logger.error(f'Iznos poreza na fisk računu se razlikuje od iznosa poreza na Odoo računu: {pdv_iznos} != {tax_amount}. Preciznost: {self.currency_id.decimal_places}')
+        if float_compare(pdv_iznos, tax_amount, precision_digits=precision):
+            _logger.error(f'Iznos poreza na fisk računu se razlikuje od iznosa poreza na Odoo računu: {pdv_iznos} != {tax_amount}. Preciznost: {precision}')
             raise ValidationError(_('Iznos poreza na fisk računu se razlikuje od iznosa poreza na Odoo računu'))
         # NOTE: provjera da li je osnovica na Odoo računu isto osnovici koju fiskaliziramo
         # kao iznos osnovice koji fiskaliziramo dovoljno dobro je uzeti osnovice Pdv-a koje fiskaliziramo
         # TODO: za sada nisu podržani dodani porezi, naknade, ...
-        if float_compare(racun_osnovica, amount_untaxed, precision_digits=self.currency_id.decimal_places):
-            _logger.error(f'Osnovica na fisk računu se razlikuje od osnovice na Odoo računu: {racun_osnovica} != {amount_untaxed}. Preciznost: {self.currency_id.decimal_places}')
+        if float_compare(racun_osnovica, amount_untaxed, precision_digits=precision):
+            _logger.error(f'Osnovica na fisk računu se razlikuje od osnovice na Odoo računu: {racun_osnovica} != {amount_untaxed}. Preciznost: {precision}')
             raise ValidationError(_('Osnovica na fisk računu se razlikuje od osnovice na Odoo računu'))
         # NOTE: provjera da li suma osnovice i poreza sa fisk računa odgovara ukupno iznosu odoo računa
         if float_compare(
             (racun_osnovica + pdv_iznos + pnp_iznos),
             float(racun.IznosUkupno),
-            precision_digits=self.currency_id.decimal_places):
-            _logger.error(f'Osnovica + Iznosi poreza ne odgovaraju ukupnom iznosu na fisk računu: {racun_osnovica + pdv_iznos + pnp_iznos} != {racun.IznosUkupno}. Preciznost: {self.currency_id.decimal_places}')
+            precision_digits=precision):
+            _logger.error(f'Osnovica + Iznosi poreza ne odgovaraju ukupnom iznosu na fisk računu: {racun_osnovica + pdv_iznos + pnp_iznos} != {racun.IznosUkupno}. Preciznost: {precision}')
             raise ValidationError(_('Osnovica + Iznosi poreza ne odgovaraju ukupnom iznosu na fisk računu'))
 
     def _fisk_msg_type(self):

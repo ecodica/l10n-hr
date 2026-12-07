@@ -1,5 +1,6 @@
 from odoo import _, api, fields, models
 from odoo.exceptions import ValidationError
+from odoo.tools.misc import formatLang
 from odoo.tools.sql import drop_index, index_exists
 
 
@@ -138,41 +139,52 @@ class AccountMove(models.Model):
         'currency_id',
     )
     def _compute_tax_totals(self):
-        res = super()._compute_tax_totals()
         """ Storno hack for Croatia,
         We print Storno invoices with negative amounts,
-        So this sets the minus sign in formatted text values
+        So this sets the minus sign in formatted text values,
+        negative amounts (e.g. advance deduction) are printed without minus.
         Second part of this hack is in qweb view, adding the same
         for quantity and amount  fields.
         """
+        super()._compute_tax_totals()
 
-        def add_minus(s):
-            return "- " + s
+        def add_minus(amount, s, currency):
+            """Return the formatted amount with the storno sign: minus for a positive amount,
+            without minus for a negative or zero amount."""
+            if currency.compare_amounts(amount, 0.0) > 0:
+                return "- " + s
+            return formatLang(self.env, abs(amount), currency_obj=currency)
         for move in self:
             if (
                 move.move_type == "out_refund"
-                and self.company_id.account_fiscal_country_id.code == "HR"
+                and move.company_id.account_fiscal_country_id.code == "HR"
             ):
                 totals = move.tax_totals
+                currency = move.currency_id
                 totals["formatted_amount_total"] = add_minus(
-                    totals["formatted_amount_total"]
+                    totals["amount_total"], totals["formatted_amount_total"], currency
                 )
                 totals["formatted_amount_untaxed"] = add_minus(
-                    totals["formatted_amount_untaxed"]
+                    totals["amount_untaxed"], totals["formatted_amount_untaxed"], currency
                 )
                 for st in totals["subtotals"]:
-                    st["formatted_amount"] = add_minus(st["formatted_amount"])
+                    st["formatted_amount"] = add_minus(
+                        st["amount"], st["formatted_amount"], currency
+                    )
                 for sg in totals["groups_by_subtotal"].keys():
                     cgt = totals["groups_by_subtotal"][sg]
                     for group in cgt:
                         group["formatted_tax_group_amount"] = add_minus(
-                            group["formatted_tax_group_amount"]
+                            group["tax_group_amount"],
+                            group["formatted_tax_group_amount"],
+                            currency,
                         )
                         group["formatted_tax_group_base_amount"] = add_minus(
-                            group["formatted_tax_group_base_amount"]
+                            group["tax_group_base_amount"],
+                            group["formatted_tax_group_base_amount"],
+                            currency,
                         )
                 move.tax_totals = totals
-            # return res
 
     @api.depends(
         "journal_id",

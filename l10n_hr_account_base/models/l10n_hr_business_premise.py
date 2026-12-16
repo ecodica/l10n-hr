@@ -118,8 +118,10 @@ class L10nHrBusinessPremise(models.Model):
             "use_date_range": True,
             "date_range_ids": date_range,
         }
-        seq = self.env["ir.sequence"].create(sequence_vals)
-        return seq
+        # The fiscal counter belongs to the premise (or its device): whoever may activate them
+        # makes it, while ir.sequence is writable by Settings administrators only.
+        seq = self.env["ir.sequence"].sudo().create(sequence_vals)
+        return seq.with_env(self.env)
 
     def _check_sequence(self, sequence):
         if not sequence:
@@ -154,7 +156,8 @@ class L10nHrBusinessPremise(models.Model):
         self.ensure_one()
         self.l10n_hr_fiscal_device_ids.button_close_device()
         if self.l10n_hr_sequence_id:
-            self.l10n_hr_sequence_id.active = False
+            # whoever may close the premise closes its counter (see _create_sequence)
+            self.l10n_hr_sequence_id.sudo().active = False
         self.l10n_hr_state = "closed"
 
     def unlink(self):

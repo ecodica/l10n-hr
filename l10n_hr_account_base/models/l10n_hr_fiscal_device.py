@@ -178,6 +178,7 @@ class L10nHrFiscalDevice(models.Model):
     def button_close_device(self):
         for device in self:
             if device.l10n_hr_sequence_id:
-                device.l10n_hr_sequence_id.active = False
+                # whoever may close the device closes its counter, as for the premise
+                device.l10n_hr_sequence_id.sudo().active = False
             device.l10n_hr_journal_ids.write({"show_on_dashboard": False})
             device.l10n_hr_state = "close"

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="hr_salary_rule_form" model="ir.ui.view">
+        <field name="name">hr.salary.rule.form.engine.alias</field>
+        <field name="model">hr.salary.rule</field>
+        <field name="inherit_id" ref="payroll.hr_salary_rule_view_form"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+    <record id="hr_salary_rule_category_form" model="ir.ui.view">
+        <field name="name">hr.salary.rule.category.form.engine.alias</field>
+        <field name="model">hr.salary.rule.category</field>
+        <field name="inherit_id" ref="payroll.hr_salary_rule_category_view_form"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+    <record id="hr_salary_rule_list" model="ir.ui.view">
+        <field name="name">hr.salary.rule.list.engine.alias</field>
+        <field name="model">hr.salary.rule</field>
+        <field name="inherit_id" ref="payroll.hr_salary_rule_view_tree"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+    <record id="view_hr_employee_grade_form" model="ir.ui.view">
+        <field name="name">hr.payroll.structure.form.engine.alias</field>
+        <field name="model">hr.payroll.structure</field>
+        <field name="inherit_id" ref="payroll.hr_payroll_structure_view_form"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+    <record id="view_hr_rule_filter" model="ir.ui.view">
+        <field name="name">hr.salary.rule.filter.engine.alias</field>
+        <field name="model">hr.salary.rule</field>
+        <field name="inherit_id" ref="payroll.hr_salary_rule_view_search"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+    <record id="view_hr_payroll_structure_list_view_inherit" model="ir.ui.view">
+        <field name="name">hr.payroll.structure.list.engine.alias</field>
+        <field name="model">hr.payroll.structure</field>
+        <field name="inherit_id" ref="payroll.hr_payroll_structure_view_tree"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+</odoo>

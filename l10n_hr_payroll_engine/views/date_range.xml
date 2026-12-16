@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_date_range_form_view_inherit" model="ir.ui.view">
+            <field name="name">date.range.form.inherit</field>
+            <field name="model">date.range</field>
+            <field name="inherit_id" ref="date_range.view_date_range_form_view"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='date_end']" position="after">
+                    <field name="fiscal_year" required="True"/>
+                </xpath>
+            </field>
+        </record>
+        <record id="view_date_range_list_view_inherit" model="ir.ui.view">
+            <field name="name">date.range.list.inherit</field>
+            <field name="model">date.range</field>
+            <field name="inherit_id" ref="date_range.view_date_range_list"/>
+            <field name="arch" type="xml">
+                <xpath expr="//field[@name='date_end']" position="after">
+                    <field name="fiscal_year" required="True"/>
+                </xpath>
+            </field>
+        </record>
+    </data>
+</odoo>

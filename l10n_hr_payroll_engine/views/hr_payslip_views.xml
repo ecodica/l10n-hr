@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+
+    <record id="hr_payslip_form_skeleton" model="ir.ui.view">
+        <field name="name">hr.payslip.form.engine.skeleton</field>
+        <field name="model">hr.payslip</field>
+        <field name="priority" eval="60"/>
+        <field name="inherit_id" ref="payroll.hr_payslip_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page name="hr_skeleton_bank" string="Bank"/>
+            </xpath>
+        </field>
+    </record>
+
+
+    <record id="view_hr_payslip_form" model="ir.ui.view">
+        <field name="name">hr.payslip.form.engine.alias</field>
+        <field name="model">hr.payslip</field>
+        <field name="priority" eval="16"/>
+        <field name="inherit_id" ref="hr_payslip_form_skeleton"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+    <record id="hr_payslip_run_form" model="ir.ui.view">
+        <field name="name">hr.payslip.run.form.engine.alias</field>
+        <field name="model">hr.payslip.run</field>
+        <field name="inherit_id" ref="payroll.hr_payslip_run_view_form"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+
+    <record id="view_hr_payslip_tree" model="ir.ui.view">
+        <field name="name">hr.payslip.tree.engine.alias</field>
+        <field name="model">hr.payslip</field>
+        <field name="inherit_id" ref="payroll.hr_payslip_view_tree"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+
+    <record id="view_hr_payslip_by_employees" model="ir.ui.view">
+        <field name="name">hr.payslip.employees.engine.alias</field>
+        <field name="model">hr.payslip.employees</field>
+        <field name="inherit_id" ref="payroll.view_hr_payslip_by_employees"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+    <record id="hr_payslip_run_tree" model="ir.ui.view">
+        <field name="name">hr.payslip.run.tree.engine.alias</field>
+        <field name="model">hr.payslip.run</field>
+        <field name="inherit_id" ref="payroll.hr_payslip_run_view_tree"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+
+    <record id="view_hr_payslip_filter" model="ir.ui.view">
+        <field name="name">hr.payslip.search.engine.alias</field>
+        <field name="model">hr.payslip</field>
+        <field name="priority" eval="16"/>
+        <field name="inherit_id" ref="payroll.hr_payslip_view_search"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+    <record id="action_view_hr_payslip_form" model="ir.actions.act_window">
+        <field name="name">Employee Payslips</field>
+        <field name="res_model">hr.payslip</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="search_view_id" ref="view_hr_payslip_filter"/>
+    </record>
+
+    <record id="hr_payslip_run_filter" model="ir.ui.view">
+        <field name="name">hr.payslip.run.search.engine.alias</field>
+        <field name="model">hr.payslip.run</field>
+        <field name="priority" eval="16"/>
+        <field name="inherit_id" ref="payroll.hr_payslip_run_view_search"/>
+        <field name="arch" type="xml">
+            <data/>
+        </field>
+    </record>
+
+    <record id="action_hr_payslip_run_tree" model="ir.actions.act_window">
+        <field name="name">Payslips Batches</field>
+        <field name="res_model">hr.payslip.run</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="search_view_id" ref="hr_payslip_run_filter"/>
+    </record>
+
+    <menuitem id="menu_department_tree" action="action_view_hr_payslip_form" parent="l10n_hr_payroll_base.menu_hr_payroll_root" groups="hr_contract.group_payroll_user" sequence="20"/>
+    <menuitem id="menu_hr_payslip_run" action="action_hr_payslip_run_tree" parent="l10n_hr_payroll_base.menu_hr_payroll_root" sequence="10"/>
+</odoo>

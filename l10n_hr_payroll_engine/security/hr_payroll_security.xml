@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="0">
+
+        <!-- Wire OCA payroll groups to the engine-neutral hr_contract groups. -->
+        <record id="payroll.group_payroll_user" model="res.groups" forcecreate="1">
+            <field name="implied_ids" eval="[(4, ref('hr_contract.group_payroll_user'))]"/>
+        </record>
+
+        <record id="payroll.group_payroll_manager" model="res.groups" forcecreate="1">
+            <field name="implied_ids" eval="[(4, ref('hr_contract.group_payroll_manager'))]"/>
+        </record>
+    </data>
+</odoo>

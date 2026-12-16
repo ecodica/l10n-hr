@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hr_payslip_payroll_user_readonly,hr.payslip.payroll.user.readonly,payroll.model_hr_payslip,hr_contract.group_payroll_user,1,0,0,0
+access_hr_payslip_run_payroll_user_readonly,hr.payslip.run.payroll.user.readonly,payroll.model_hr_payslip_run,hr_contract.group_payroll_user,1,0,0,0
+access_hr_payslip_line_payroll_user_readonly,hr.payslip.line.payroll.user.readonly,payroll.model_hr_payslip_line,hr_contract.group_payroll_user,1,0,0,0
+access_hr_payslip_input_payroll_user_readonly,hr.payslip.input.payroll.user.readonly,payroll.model_hr_payslip_input,hr_contract.group_payroll_user,1,0,0,0
+access_hr_payslip_worked_days_payroll_user_readonly,hr.payslip.worked.days.payroll.user.readonly,payroll.model_hr_payslip_worked_days,hr_contract.group_payroll_user,1,0,0,0

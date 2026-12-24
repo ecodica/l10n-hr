@@ -313,7 +313,14 @@ class FiscalFiscalMixin(models.AbstractModel):
         }
         iznos_oslob_pdv, iznos_ne_podl_opor, iznos_marza = 0.00, 0.00, 0.00
 
-        for tax_line in self.line_ids.filtered(lambda l: l.display_type == 'tax'):
+        tax_lines = self.line_ids.filtered(lambda l: l.display_type == 'tax')
+        taxative = self.company_id.l10n_hr_fiskal_taxative
+        if not taxative:
+            # NOTE: tvrtka izvan sustava PDV-a i dalje moze biti obveznik poreza na potrosnju
+            tax_lines = tax_lines.filtered(lambda l: l.tax_line_id.l10n_hr_fiskal_type == 'Pnp')
+
+        pnp_repartition = {}
+        for tax_line in tax_lines:
             if not tax_line.tax_line_id.l10n_hr_fiskal_type:
                 raise ValidationError(_("Tax '%s' missing fiskal type!") % tax_line.tax_line_id.name)
             fiskal_type = tax_line.tax_line_id.l10n_hr_fiskal_type
@@ -328,6 +335,14 @@ class FiscalFiscalMixin(models.AbstractModel):
             if fiskal_type in ['Pdv', 'Pnp']:
                 if not tax_data[fiskal_type].get(stopa):
                     tax_data[fiskal_type][stopa] = {'Osnovica': osnovica, 'Iznos': 0.0}
+                elif fiskal_type == 'Pnp' and pnp_repartition.get(
+                    tax_line.tax_line_id, tax_line.tax_repartition_line_id
+                ) == tax_line.tax_repartition_line_id:
+                    # NOTE: zbroji osnovice PNP-a iste stope, ali osnovicu istog poreza
+                    # podijeljenog na vise stavki (repartition) uzmi samo jednom
+                    tax_data[fiskal_type][stopa]['Osnovica'] += osnovica
+                if fiskal_type == 'Pnp':
+                    pnp_repartition.setdefault(tax_line.tax_line_id, tax_line.tax_repartition_line_id)
                 tax_data[fiskal_type][stopa]['Iznos'] += iznos
             elif fiskal_type == "OstaliPor":
                 tax_data["OstaliPor"].append({
@@ -339,6 +354,9 @@ class FiscalFiscalMixin(models.AbstractModel):
 
             elif fiskal_type == "Naknade":
                 tax_data["Naknade"].append({"NazivN": tax_line.tax_line_id.name, "IznosN": iznos})
+
+        if not taxative:
+            return tax_data
 
         # NOTE: Stavke oslobodjene od poreza, Odoo ne kreira stavke temeljnice ako je stop 0.0
         # TODO: provjeriti kako slati stavke sa stopom 0 i da li ima takvih slucajeva u praksi
@@ -370,8 +388,6 @@ class FiscalFiscalMixin(models.AbstractModel):
 
     def _prepare_fisk_racun_taxes(self, factory):
         res = {}
-        if not self.company_id.l10n_hr_fiskal_taxative:
-            return res
         tax_data = self._get_fisk_tax_values()
         for pdv in tax_data["Pdv"]:
             if not res.get("Pdv"):
@@ -470,6 +486,45 @@ class FiscalFiscalMixin(models.AbstractModel):
 
         return racun
 
+    def _validate_fisk_racun_pnp(self, racun):
+        """Provjeri da PNP na fisk racunu po stopi odgovara stavkama Odoo racuna"""
+        digits = self.currency_id.decimal_places
+        expected = {}
+
+        def get_vals(tax):
+            return expected.setdefault(
+                fiskal.format_decimal(tax.amount), {'Osnovica': 0.0, 'Iznos': 0.0, 'lines': 0})
+
+        for line in self.line_ids:
+            if line.display_type == 'tax' and line.tax_line_id.l10n_hr_fiskal_type == 'Pnp':
+                get_vals(line.tax_line_id)['Iznos'] -= line.balance
+            elif line.display_type == 'product':
+                for tax in line.tax_ids.flatten_taxes_hierarchy():
+                    if tax.l10n_hr_fiskal_type == 'Pnp':
+                        vals = get_vals(tax)
+                        vals['Osnovica'] -= line.balance
+                        vals['lines'] += 1
+
+        sent = {porez.Stopa: porez for porez in (racun.Pnp and racun.Pnp.Porez or [])}
+        for stopa in set(expected) | set(sent):
+            vals = expected.get(stopa, {'Osnovica': 0.0, 'Iznos': 0.0, 'lines': 0})
+            osnovica = float(sent[stopa].Osnovica) if stopa in sent else 0.0
+            iznos = float(sent[stopa].Iznos) if stopa in sent else 0.0
+            if stopa not in sent and not float_compare(vals['Iznos'], 0.0, precision_digits=digits):
+                # porez zaokruzen na 0.00 nema stavku poreza pa se ne salje
+                continue
+            if float_compare(iznos, vals['Iznos'], precision_digits=digits):
+                _logger.error(f"Iznos PNP-a {stopa}% na fisk računu se razlikuje od iznosa na Odoo računu: {iznos} != {vals['Iznos']}")
+                raise ValidationError(_('Iznos poreza na potrošnju na fisk računu se razlikuje od iznosa na Odoo računu'))
+            # NOTE: kod globalnog zaokruzivanja poreza osnovica moze odstupati do pola centa po stavci
+            tolerance = vals['lines'] * 0.5 * 10 ** -digits
+            if (
+                self.company_id.tax_calculation_rounding_method != 'round_globally'
+                or float_compare(abs(osnovica - vals['Osnovica']), tolerance, precision_digits=digits + 1) > 0
+            ) and float_compare(osnovica, vals['Osnovica'], precision_digits=digits):
+                _logger.error(f"Osnovica PNP-a {stopa}% na fisk računu se razlikuje od osnovice na Odoo računu: {osnovica} != {vals['Osnovica']}")
+                raise ValidationError(_('Osnovica poreza na potrošnju na fisk računu se razlikuje od osnovice na Odoo računu'))
+
     def _validate_fisk_racun(self, racun):
         """Provjeri ispravnost generiranog fisk racuna prije slanja"""
         racun_osnovica = (
@@ -479,9 +534,10 @@ class FiscalFiscalMixin(models.AbstractModel):
         pdv_iznos = racun.Pdv and sum([float(porez.Iznos) for porez in racun.Pdv.Porez]) or 0.0
         pnp_iznos = racun.Pnp and sum([float(porez.Iznos) for porez in racun.Pnp.Porez]) or 0.0
         # NOTE: ako je ukupni iznos računa negativan tada je negativna i osnovica računa
-        # NOTE: ako tvrtka nije u sustava PDV_a, tada j iznos racuna jednak ukupnom iznosu racuna
+        # NOTE: ako tvrtka nije u sustavu PDV-a, tada je osnovica jednaka ukupnom iznosu racuna
+        # umanjenom za porez na potrosnju
         if not racun.USustPdv:
-            racun_osnovica = float(racun.IznosUkupno)
+            racun_osnovica = float(racun.IznosUkupno) - pnp_iznos
         amount_untaxed = (
             round(float(racun.IznosUkupno),self.currency_id.decimal_places) < 0 and
             self.amount_untaxed * (-1) or
@@ -492,6 +548,7 @@ class FiscalFiscalMixin(models.AbstractModel):
         if float_compare(pdv_iznos, tax_amount, precision_digits=self.currency_id.decimal_places):
             _logger.error(f'Iznos poreza na fisk računu se razlikuje od iznosa poreza na Odoo računu: {pdv_iznos} != {tax_amount}. Preciznost: {self.currency_id.decimal_places}')
             raise ValidationError(_('Iznos poreza na fisk računu se razlikuje od iznosa poreza na Odoo računu'))
+        self._validate_fisk_racun_pnp(racun)
         # NOTE: provjera da li je osnovica na Odoo računu isto osnovici koju fiskaliziramo
         # kao iznos osnovice koji fiskaliziramo dovoljno dobro je uzeti osnovice Pdv-a koje fiskaliziramo
         # TODO: za sada nisu podržani dodani porezi, naknade, ...

@@ -1365,6 +1365,7 @@
             <field name="code">01.27.09</field>
             <field name="name">Beverage crops n.e.c.</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.01_27_0"/>
         </record>
@@ -2896,10 +2897,19 @@
             <field name="parent_id" ref="l10n_hr_kpd.06_10"/>
         </record>
 
+        <record id="l10n_hr_kpd.06_10_10" model="l10n.hr.kpd">
+            <field name="code">06.10.10</field>
+            <field name="name">Petroleum oils and oils obtained from bituminous minerals, crude</field>
+            <field name="date_start">2027-01-01</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.06_10_1"/>
+        </record>
+
         <record id="l10n_hr_kpd.06_10_11" model="l10n.hr.kpd">
             <field name="code">06.10.11</field>
             <field name="name">Natural gas condensates</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.06_10_1"/>
         </record>
@@ -2908,6 +2918,7 @@
             <field name="code">06.10.12</field>
             <field name="name">Other petroleum oils and oils obtained from bituminous minerals, crude</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.06_10_1"/>
         </record>
@@ -2930,7 +2941,7 @@
 
         <record id="l10n_hr_kpd.06_2" model="l10n.hr.kpd">
             <field name="code">06.2</field>
-            <field name="name">Natural gas, liquefied or in gaseous state</field>
+            <field name="name">Natural gas, liquefied or in gaseous state; natural gas condensates</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">3</field>
             <field name="parent_id" ref="l10n_hr_kpd.06"/>
@@ -2938,7 +2949,7 @@
 
         <record id="l10n_hr_kpd.06_20" model="l10n.hr.kpd">
             <field name="code">06.20</field>
-            <field name="name">Natural gas, liquefied or in gaseous state</field>
+            <field name="name">Natural gas, liquefied or in gaseous state; natural gas condensates</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">4</field>
             <field name="parent_id" ref="l10n_hr_kpd.06_2"/>
@@ -2946,7 +2957,7 @@
 
         <record id="l10n_hr_kpd.06_20_0" model="l10n.hr.kpd">
             <field name="code">06.20.0</field>
-            <field name="name">Natural gas, liquefied or in gaseous state</field>
+            <field name="name">Natural gas, liquefied or in gaseous state; natural gas condensates</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.06_20"/>
@@ -2954,7 +2965,7 @@
 
         <record id="l10n_hr_kpd.06_20_00" model="l10n.hr.kpd">
             <field name="code">06.20.00</field>
-            <field name="name">Natural gas, liquefied or in gaseous state</field>
+            <field name="name">Natural gas, liquefied or in gaseous state; natural gas condensates</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.06_20_0"/>
@@ -6305,7 +6316,7 @@
 
         <record id="l10n_hr_kpd.11_03" model="l10n.hr.kpd">
             <field name="code">11.03</field>
-            <field name="name">Other fermented beverages (e.g., cider, perry, mead); mixed beverages containing alcohol</field>
+            <field name="name">Other fermented beverages (e.g. cider, perry, mead); mixtures of fermented beverages and mixtures of fermented beverages with non-alcoholic beverages</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">4</field>
             <field name="parent_id" ref="l10n_hr_kpd.11_0"/>
@@ -6313,7 +6324,7 @@
 
         <record id="l10n_hr_kpd.11_03_1" model="l10n.hr.kpd">
             <field name="code">11.03.1</field>
-            <field name="name">Other fermented beverages (e.g., cider, perry, mead); mixed beverages containing alcohol</field>
+            <field name="name">Other fermented beverages (e.g. cider, perry, mead); mixtures of fermented beverages and mixtures of fermented beverages with non-alcoholic beverages</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.11_03"/>
@@ -6321,7 +6332,7 @@
 
         <record id="l10n_hr_kpd.11_03_10" model="l10n.hr.kpd">
             <field name="code">11.03.10</field>
-            <field name="name">Other fermented beverages (e.g., cider, perry, mead); mixed beverages containing alcohol</field>
+            <field name="name">Other fermented beverages (e.g. cider, perry, mead); mixtures of fermented beverages and mixtures of fermented beverages with non-alcoholic beverages</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.11_03_1"/>
@@ -6329,7 +6340,7 @@
 
         <record id="l10n_hr_kpd.11_03_9" model="l10n.hr.kpd">
             <field name="code">11.03.9</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of other fermented beverages (e.g., cider, perry, mead); mixed beverages containing alcohol</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of other fermented beverages (e.g. cider, perry, mead), mixtures of fermented beverages and mixtures of fermented beverages with non-alcoholic beverages</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.11_03"/>
@@ -6337,7 +6348,7 @@
 
         <record id="l10n_hr_kpd.11_03_99" model="l10n.hr.kpd">
             <field name="code">11.03.99</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of other fermented beverages (e.g., cider, perry, mead); mixed beverages containing alcohol</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of other fermented beverages (e.g. cider, perry, mead), mixtures of fermented beverages and mixtures of fermented beverages with non-alcoholic beverages</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.11_03_9"/>
@@ -8561,7 +8572,7 @@
 
         <record id="l10n_hr_kpd.15_12" model="l10n.hr.kpd">
             <field name="code">15.12</field>
-            <field name="name">Saddlery and harness; luggage, handbags and the like; other articles of leather</field>
+            <field name="name">Luggage, handbags, saddlery and harness of any materials; other articles of leather</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">4</field>
             <field name="parent_id" ref="l10n_hr_kpd.15_1"/>
@@ -8569,7 +8580,7 @@
 
         <record id="l10n_hr_kpd.15_12_1" model="l10n.hr.kpd">
             <field name="code">15.12.1</field>
-            <field name="name">Saddlery and harness; luggage, handbags and the like; other articles of leather</field>
+            <field name="name">Luggage, handbags, saddlery and harness of any materials; other articles of leather</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.15_12"/>
@@ -8609,7 +8620,7 @@
 
         <record id="l10n_hr_kpd.15_12_9" model="l10n.hr.kpd">
             <field name="code">15.12.9</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of saddlery and harness; luggage, handbags and the like; other articles of leather</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of luggage, handbags, saddlery and harness of any materials and other articles of leather</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.15_12"/>
@@ -8617,7 +8628,7 @@
 
         <record id="l10n_hr_kpd.15_12_99" model="l10n.hr.kpd">
             <field name="code">15.12.99</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of saddlery and harness; luggage, handbags and the like; other articles of leather</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of luggage, handbags, saddlery and harness of any materials and other articles of leather</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.15_12_9"/>
@@ -8769,7 +8780,7 @@
 
         <record id="l10n_hr_kpd.16_1" model="l10n.hr.kpd">
             <field name="code">16.1</field>
-            <field name="name">Wood, sawn and planed; processing and finishing services of wood</field>
+            <field name="name">Wood, sawn and planed; processed and finished wood</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">3</field>
             <field name="parent_id" ref="l10n_hr_kpd.16"/>
@@ -8865,16 +8876,25 @@
 
         <record id="l10n_hr_kpd.16_11_3" model="l10n.hr.kpd">
             <field name="code">16.11.3</field>
-            <field name="name">Wood in the rough; railway or tramway sleepers (cross-ties) of wood, impregnated or otherwise treated</field>
+            <field name="name">Other wood, unworked or untreated</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.16_11"/>
+        </record>
+
+        <record id="l10n_hr_kpd.16_11_30" model="l10n.hr.kpd">
+            <field name="code">16.11.30</field>
+            <field name="name">Other wood, unworked or untreated</field>
+            <field name="date_start">2027-01-01</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.16_11_3"/>
         </record>
 
         <record id="l10n_hr_kpd.16_11_31" model="l10n.hr.kpd">
             <field name="code">16.11.31</field>
             <field name="name">Wood in the rough, treated with paint, stains, creosote or other preservatives</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.16_11_3"/>
         </record>
@@ -8883,6 +8903,7 @@
             <field name="code">16.11.32</field>
             <field name="name">Railway or tramway sleepers (cross-ties) of wood, impregnated</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.16_11_3"/>
         </record>
@@ -8891,6 +8912,7 @@
             <field name="code">16.11.33</field>
             <field name="name">Other wood in the rough</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.16_11_3"/>
         </record>
@@ -8913,7 +8935,7 @@
 
         <record id="l10n_hr_kpd.16_12" model="l10n.hr.kpd">
             <field name="code">16.12</field>
-            <field name="name">Processing and finishing services of wood</field>
+            <field name="name">Processed and finished wood</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">4</field>
             <field name="parent_id" ref="l10n_hr_kpd.16_1"/>
@@ -8923,6 +8945,7 @@
             <field name="code">16.12.0</field>
             <field name="name">Processing and finishing services of wood</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.16_12"/>
         </record>
@@ -8931,8 +8954,41 @@
             <field name="code">16.12.00</field>
             <field name="name">Processing and finishing services of wood</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.16_12_0"/>
+        </record>
+
+        <record id="l10n_hr_kpd.16_12_1" model="l10n.hr.kpd">
+            <field name="code">16.12.1</field>
+            <field name="name">Processed and finished wood</field>
+            <field name="date_start">2027-01-01</field>
+            <field name="level">5</field>
+            <field name="parent_id" ref="l10n_hr_kpd.16_12"/>
+        </record>
+
+        <record id="l10n_hr_kpd.16_12_10" model="l10n.hr.kpd">
+            <field name="code">16.12.10</field>
+            <field name="name">Processed and finished wood</field>
+            <field name="date_start">2027-01-01</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.16_12_1"/>
+        </record>
+
+        <record id="l10n_hr_kpd.16_12_9" model="l10n.hr.kpd">
+            <field name="code">16.12.9</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of processed and finished wood</field>
+            <field name="date_start">2027-01-01</field>
+            <field name="level">5</field>
+            <field name="parent_id" ref="l10n_hr_kpd.16_12"/>
+        </record>
+
+        <record id="l10n_hr_kpd.16_12_99" model="l10n.hr.kpd">
+            <field name="code">16.12.99</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of processed and finished wood</field>
+            <field name="date_start">2027-01-01</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.16_12_9"/>
         </record>
 
         <record id="l10n_hr_kpd.16_2" model="l10n.hr.kpd">
@@ -9449,7 +9505,7 @@
 
         <record id="l10n_hr_kpd.16_28_9" model="l10n.hr.kpd">
             <field name="code">16.28.9</field>
-            <field name="name">Wood and cork, except furniture; straw and plaiting material manufacturing services; sub-contracted operations as part of manufacturing of other products of wood and articles of cork, straw and plaiting materials</field>
+            <field name="name">Manufacturing services of other products of wood and articles of cork, straw and plaiting materials except furniture; sub-contracted operations as part of manufacturing of other products of wood and articles of cork, straw and plaiting materials except furniture</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.16_28"/>
@@ -9457,7 +9513,7 @@
 
         <record id="l10n_hr_kpd.16_28_91" model="l10n.hr.kpd">
             <field name="code">16.28.91</field>
-            <field name="name">Wood and cork, except furniture; straw and plaiting material manufacturing services</field>
+            <field name="name">Manufacturing services of other products of wood and articles of cork, straw and plaiting materials except furniture</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.16_28_9"/>
@@ -9465,7 +9521,7 @@
 
         <record id="l10n_hr_kpd.16_28_99" model="l10n.hr.kpd">
             <field name="code">16.28.99</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of other products of wood and articles of cork, straw and plaiting materials</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of other products of wood and articles of cork, straw and plaiting materials except furniture</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.16_28_9"/>
@@ -9945,7 +10001,7 @@
 
         <record id="l10n_hr_kpd.17_22_12" model="l10n.hr.kpd">
             <field name="code">17.22.12</field>
-            <field name="name">Sanitary towels and tampons, napkins and napkin liners for babies and similar sanitary articles and articles of apparel and clothing accessories, of paper pulp, paper, cellulose wadding or webs of cellulose fibres</field>
+            <field name="name">Sanitary towels and tampons, napkins and napkin liners and similar sanitary articles and articles of apparel and clothing accessories, of paper pulp, paper, cellulose wadding or webs of cellulose fibres</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.17_22_1"/>
@@ -10577,7 +10633,7 @@
 
         <record id="l10n_hr_kpd.19_20_24" model="l10n.hr.kpd">
             <field name="code">19.20.24</field>
-            <field name="name">Naphtha</field>
+            <field name="name">Light oils and preparations, of petroleum or bituminous minerals n.e.c.</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.19_20_2"/>
@@ -13153,7 +13209,7 @@
 
         <record id="l10n_hr_kpd.22_11_9" model="l10n.hr.kpd">
             <field name="code">22.11.9</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of rubber tyres and tubes; retreading and rebuilding of rubber tyres</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of rubber tyres and tubes, retreading and rebuilding of rubber tyres</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.22_11"/>
@@ -13161,7 +13217,7 @@
 
         <record id="l10n_hr_kpd.22_11_99" model="l10n.hr.kpd">
             <field name="code">22.11.99</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of rubber tyres and tubes; retreading and rebuilding of rubber tyres</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of rubber tyres and tubes, retreading and rebuilding of rubber tyres</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.22_11_9"/>
@@ -13545,7 +13601,7 @@
 
         <record id="l10n_hr_kpd.22_23_9" model="l10n.hr.kpd">
             <field name="code">22.23.9</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of doors, windows and their frames and thresholds for doors; shutters, blinds and similar articles and parts thereof, of plastics</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of doors, windows and their frames and thresholds for doors, shutters, blinds and similar articles and parts thereof, of plastics</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.22_23"/>
@@ -13553,7 +13609,7 @@
 
         <record id="l10n_hr_kpd.22_23_99" model="l10n.hr.kpd">
             <field name="code">22.23.99</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of doors, windows and their frames and thresholds for doors; shutters, blinds and similar articles and parts thereof, of plastics</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of doors, windows and their frames and thresholds for doors, shutters, blinds and similar articles and parts thereof, of plastics</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.22_23_9"/>
@@ -15153,7 +15209,7 @@
 
         <record id="l10n_hr_kpd.23_99_19" model="l10n.hr.kpd">
             <field name="code">23.99.19</field>
-            <field name="name">Non-metallic mineral products n.e.c.</field>
+            <field name="name">Other miscellaneous non-metallic mineral products n.e.c.</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.23_99_1"/>
@@ -15233,7 +15289,7 @@
 
         <record id="l10n_hr_kpd.24_10_14" model="l10n.hr.kpd">
             <field name="code">24.10.14</field>
-            <field name="name">Granules and powders, of pig iron and spiegeleisen, or steel</field>
+            <field name="name">Granules and powders, of pig iron, spiegeleisen, iron or steel</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.24_10_1"/>
@@ -16537,7 +16593,7 @@
 
         <record id="l10n_hr_kpd.24_46_9" model="l10n.hr.kpd">
             <field name="code">24.46.9</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of natural uranium and its compounds; alloys, dispersions, ceramic products and mixtures containing natural uranium or natural uranium compounds</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of natural uranium and its compounds and alloys, dispersions, ceramic products and mixtures containing natural uranium or natural uranium compounds</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.24_46"/>
@@ -16545,7 +16601,7 @@
 
         <record id="l10n_hr_kpd.24_46_99" model="l10n.hr.kpd">
             <field name="code">24.46.99</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of natural uranium and its compounds; alloys, dispersions, ceramic products and mixtures containing natural uranium or natural uranium compounds</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of natural uranium and its compounds and alloys, dispersions, ceramic products and mixtures containing natural uranium or natural uranium compounds</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.24_46_9"/>
@@ -16889,7 +16945,7 @@
 
         <record id="l10n_hr_kpd.25_21" model="l10n.hr.kpd">
             <field name="code">25.21</field>
-            <field name="name">Central heating radiators, steam generators and boilers</field>
+            <field name="name">Radiators for central heating; superheated water and vapour generating boilers, auxiliary plant and vapour power units; nuclear reactors</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">4</field>
             <field name="parent_id" ref="l10n_hr_kpd.25_2"/>
@@ -16897,7 +16953,7 @@
 
         <record id="l10n_hr_kpd.25_21_1" model="l10n.hr.kpd">
             <field name="code">25.21.1</field>
-            <field name="name">Central heating radiators and boilers</field>
+            <field name="name">Radiators for central heating; superheated water and vapour generating boilers, auxiliary plant and vapour power units</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.25_21"/>
@@ -16961,7 +17017,7 @@
 
         <record id="l10n_hr_kpd.25_21_9" model="l10n.hr.kpd">
             <field name="code">25.21.9</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of central heating radiators, steam generators and boilers</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of radiators for central heating, superheated water and vapour generating boilers, auxiliary plant and vapour power units and nuclear reactors</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.25_21"/>
@@ -16969,7 +17025,7 @@
 
         <record id="l10n_hr_kpd.25_21_99" model="l10n.hr.kpd">
             <field name="code">25.21.99</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of central heating radiators, steam generators and boilers</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of radiators for central heating, superheated water and vapour generating boilers, auxiliary plant and vapour power units and nuclear reactors</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.25_21_9"/>
@@ -21385,7 +21441,7 @@
 
         <record id="l10n_hr_kpd.28_21_18" model="l10n.hr.kpd">
             <field name="code">28.21.18</field>
-            <field name="name">Parts of ovens, furnaces and permanent household heating equipment</field>
+            <field name="name">Parts of ovens, furnaces and permanent household heating equipment, excluding parts for central heating boilers</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.28_21_1"/>
@@ -21713,7 +21769,7 @@
 
         <record id="l10n_hr_kpd.28_25_13" model="l10n.hr.kpd">
             <field name="code">28.25.13</field>
-            <field name="name">Refrigeration and freezing equipment and reversible heat pumps</field>
+            <field name="name">Refrigeration and freezing equipment</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.28_25_1"/>
@@ -22241,7 +22297,7 @@
 
         <record id="l10n_hr_kpd.28_30_7" model="l10n.hr.kpd">
             <field name="code">28.30.7</field>
-            <field name="name">Other agricultural machinery</field>
+            <field name="name">Other agricultural and forestry machinery</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.28_30"/>
@@ -22289,7 +22345,7 @@
 
         <record id="l10n_hr_kpd.28_30_79" model="l10n.hr.kpd">
             <field name="code">28.30.79</field>
-            <field name="name">Other agricultural machinery n.e.c.</field>
+            <field name="name">Other agricultural and forestry machinery n.e.c.</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.28_30_7"/>
@@ -22401,7 +22457,7 @@
 
         <record id="l10n_hr_kpd.28_41_24" model="l10n.hr.kpd">
             <field name="code">28.41.24</field>
-            <field name="name">Machine tools for planing, sawing, cutting-off or otherwise cutting metal</field>
+            <field name="name">Machine tools for planing, sawing, cutting-off and other machine tools working by removing metal</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.28_41_2"/>
@@ -22673,7 +22729,7 @@
 
         <record id="l10n_hr_kpd.28_92_22" model="l10n.hr.kpd">
             <field name="code">28.92.22</field>
-            <field name="name">Self-propelled graders and levellers; motor scrapers</field>
+            <field name="name">Self-propelled graders, levellers and scrapers</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.28_92_2"/>
@@ -22849,7 +22905,7 @@
 
         <record id="l10n_hr_kpd.28_93_15" model="l10n.hr.kpd">
             <field name="code">28.93.15</field>
-            <field name="name">Non-electric bakery ovens; non-domestic equipment for cooking or heating</field>
+            <field name="name">Bakery and biscuit ovens and other non-domestic machinery, plant and equipment for making hot drinks or for cooking or heating food</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.28_93_1"/>
@@ -23329,7 +23385,7 @@
 
         <record id="l10n_hr_kpd.28_99_3" model="l10n.hr.kpd">
             <field name="code">28.99.3</field>
-            <field name="name">Special-purpose machinery n.e.c.</field>
+            <field name="name">Other miscellaneous special-purpose machinery n.e.c.</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.28_99"/>
@@ -23769,7 +23825,7 @@
 
         <record id="l10n_hr_kpd.29_20_9" model="l10n.hr.kpd">
             <field name="code">29.20.9</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of bodies and coachwork for motor vehicles; trailers and semi-trailers</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of bodies and coachwork for motor vehicles, trailers and semi-trailers</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.29_20"/>
@@ -23777,7 +23833,7 @@
 
         <record id="l10n_hr_kpd.29_20_99" model="l10n.hr.kpd">
             <field name="code">29.20.99</field>
-            <field name="name">Sub-contracted operations as part of manufacturing of bodies and coachwork for motor vehicles; trailers and semi-trailers</field>
+            <field name="name">Sub-contracted operations as part of manufacturing of bodies and coachwork for motor vehicles, trailers and semi-trailers</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.29_20_9"/>
@@ -25969,7 +26025,7 @@
 
         <record id="l10n_hr_kpd.32_99_16" model="l10n.hr.kpd">
             <field name="code">32.99.16</field>
-            <field name="name">Slates and boards; date, sealing or numbering stamps and the like; typewriter or similar ribbons; ink-pads</field>
+            <field name="name">Date, sealing or numbering stamps and the like; typewriter or similar ribbons; ink-pads</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.32_99_1"/>
@@ -27064,7 +27120,7 @@
 
         <record id="l10n_hr_kpd.35_21_01" model="l10n.hr.kpd">
             <field name="code">35.21.01</field>
-            <field name="name">Manufactured gas from conventional sources, for energy supply</field>
+            <field name="name">Manufactured gas from non-renewable sources, for energy supply</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.35_21_0"/>
@@ -29096,6 +29152,7 @@
             <field name="code">42.99.23</field>
             <field name="name">Construction works for indoor sport infrastructure</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.42_99_2"/>
         </record>
@@ -29893,7 +29950,7 @@
 
         <record id="l10n_hr_kpd.46_11_09" model="l10n.hr.kpd">
             <field name="code">46.11.09</field>
-            <field name="name">Wholesale trade services on a fee or contract basis of agricultural raw materials, live animals, textile raw materials and semi-finished goods n.e.c.</field>
+            <field name="name">Wholesale trade services on a fee or contract basis of agricultural raw materials, textile raw materials and semi-finished goods n.e.c.</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.46_11_0"/>
@@ -30211,6 +30268,14 @@
             <field name="parent_id" ref="l10n_hr_kpd.46_18_2"/>
         </record>
 
+        <record id="l10n_hr_kpd.46_18_29" model="l10n.hr.kpd">
+            <field name="code">46.18.29</field>
+            <field name="name">Wholesale trade services on a fee or contract basis of other miscellaneous particular products n.e.c.</field>
+            <field name="date_start">2027-01-01</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.46_18_2"/>
+        </record>
+
         <record id="l10n_hr_kpd.46_19" model="l10n.hr.kpd">
             <field name="code">46.19</field>
             <field name="name">Wholesale trade services on a fee or contract basis of non-specialised goods</field>
@@ -30287,6 +30352,14 @@
             <field name="code">46.21.14</field>
             <field name="name">Wholesale trade services of animal feeds</field>
             <field name="date_start">2025-01-01</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.46_21_1"/>
+        </record>
+
+        <record id="l10n_hr_kpd.46_21_19" model="l10n.hr.kpd">
+            <field name="code">46.21.19</field>
+            <field name="name">Wholesale trade services of agricultural raw materials n.e.c.</field>
+            <field name="date_start">2027-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.46_21_1"/>
         </record>
@@ -30997,7 +31070,7 @@
 
         <record id="l10n_hr_kpd.46_49_1" model="l10n.hr.kpd">
             <field name="code">46.49.1</field>
-            <field name="name">Wholesale trade services of cutlery and domestic metal ware, wickerwork, cork goods and other household articles</field>
+            <field name="name">Wholesale trade services of other household articles</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.46_49"/>
@@ -31029,7 +31102,7 @@
 
         <record id="l10n_hr_kpd.46_49_19" model="l10n.hr.kpd">
             <field name="code">46.49.19</field>
-            <field name="name">Wholesale trade services of cutlery and domestic metal ware, wickerwork, cork goods and other household articles n.e.c.</field>
+            <field name="name">Wholesale trade services of other household articles n.e.c.</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.46_49_1"/>
@@ -32365,7 +32438,7 @@
 
         <record id="l10n_hr_kpd.47_52_09" model="l10n.hr.kpd">
             <field name="code">47.52.09</field>
-            <field name="name">Retail sale services of hardware, building materials, paints and glass n.e.c.</field>
+            <field name="name">Retail sale services of building materials n.e.c.</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.47_52_0"/>
@@ -33580,7 +33653,7 @@
 
         <record id="l10n_hr_kpd.49_41_1" model="l10n.hr.kpd">
             <field name="code">49.41.1</field>
-            <field name="name">Road transport services</field>
+            <field name="name">Road transport services of goods</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.49_41"/>
@@ -35410,7 +35483,7 @@
 
         <record id="l10n_hr_kpd.58_11_11" model="l10n.hr.kpd">
             <field name="code">58.11.11</field>
-            <field name="name">Printed educational books</field>
+            <field name="name">Printed educational, professional, technical and scholarly books</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.58_11_1"/>
@@ -35794,7 +35867,7 @@
 
         <record id="l10n_hr_kpd.58_19_3" model="l10n.hr.kpd">
             <field name="code">58.19.3</field>
-            <field name="name">Licensing services of other printed matter</field>
+            <field name="name">Licensing services for other printed matter and for other online content, other than directories and mailing lists</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.58_19"/>
@@ -35802,7 +35875,7 @@
 
         <record id="l10n_hr_kpd.58_19_30" model="l10n.hr.kpd">
             <field name="code">58.19.30</field>
-            <field name="name">Licensing services of other printed matter</field>
+            <field name="name">Licensing services for other printed matter and for other online content, other than directories and mailing lists</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.58_19_3"/>
@@ -35970,7 +36043,7 @@
 
         <record id="l10n_hr_kpd.58_21_41" model="l10n.hr.kpd">
             <field name="code">58.21.41</field>
-            <field name="name">Licensing services of the right to use computer games</field>
+            <field name="name">Licensing services for the right to reproduce, distribute or use computer games</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.58_21_4"/>
@@ -35978,7 +36051,7 @@
 
         <record id="l10n_hr_kpd.58_21_42" model="l10n.hr.kpd">
             <field name="code">58.21.42</field>
-            <field name="name">Licensing right to reproduce or possibility to add own content or to transform computer games</field>
+            <field name="name">Licensing services for the right to do or to authorise adaptation, arrangement or any other alteration of computer games</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.58_21_4"/>
@@ -35986,7 +36059,7 @@
 
         <record id="l10n_hr_kpd.58_21_5" model="l10n.hr.kpd">
             <field name="code">58.21.5</field>
-            <field name="name">Intermediation services of software publishing</field>
+            <field name="name">Intermediation services for publishing of computer games</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.58_21"/>
@@ -35994,7 +36067,7 @@
 
         <record id="l10n_hr_kpd.58_21_50" model="l10n.hr.kpd">
             <field name="code">58.21.50</field>
-            <field name="name">Intermediation services of software publishing</field>
+            <field name="name">Intermediation services for publishing of computer games</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.58_21_5"/>
@@ -36154,7 +36227,7 @@
 
         <record id="l10n_hr_kpd.58_29_41" model="l10n.hr.kpd">
             <field name="code">58.29.41</field>
-            <field name="name">Licensing services of the right to use software other than computer games</field>
+            <field name="name">Licensing services for the right to reproduce, distribute or use computer software other than computer games</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.58_29_4"/>
@@ -36162,10 +36235,26 @@
 
         <record id="l10n_hr_kpd.58_29_42" model="l10n.hr.kpd">
             <field name="code">58.29.42</field>
-            <field name="name">Licensing right to reproduce or possibility to add own content or to transform computer software other than computer games</field>
+            <field name="name">Licensing services for the right to do or to authorise adaptation, arrangement or any other alteration of computer software other than computer games</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.58_29_4"/>
+        </record>
+
+        <record id="l10n_hr_kpd.58_29_5" model="l10n.hr.kpd">
+            <field name="code">58.29.5</field>
+            <field name="name">Intermediation services for other software publishing</field>
+            <field name="date_start">2027-01-01</field>
+            <field name="level">5</field>
+            <field name="parent_id" ref="l10n_hr_kpd.58_29"/>
+        </record>
+
+        <record id="l10n_hr_kpd.58_29_50" model="l10n.hr.kpd">
+            <field name="code">58.29.50</field>
+            <field name="name">Intermediation services for other software publishing</field>
+            <field name="date_start">2027-01-01</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.58_29_5"/>
         </record>
 
         <record id="l10n_hr_kpd.59" model="l10n.hr.kpd">
@@ -36688,10 +36777,19 @@
             <field name="parent_id" ref="l10n_hr_kpd.60_20"/>
         </record>
 
+        <record id="l10n_hr_kpd.60_20_10" model="l10n.hr.kpd">
+            <field name="code">60.20.10</field>
+            <field name="name">Television programming and broadcasting services</field>
+            <field name="date_start">2027-01-01</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.60_20_1"/>
+        </record>
+
         <record id="l10n_hr_kpd.60_20_11" model="l10n.hr.kpd">
             <field name="code">60.20.11</field>
             <field name="name">Linear television programming and broadcasting services</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.60_20_1"/>
         </record>
@@ -36700,6 +36798,7 @@
             <field name="code">60.20.12</field>
             <field name="name">Online video-on-demand services</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.60_20_1"/>
         </record>
@@ -36708,13 +36807,14 @@
             <field name="code">60.20.13</field>
             <field name="name">Other video-on-demand services</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.60_20_1"/>
         </record>
 
         <record id="l10n_hr_kpd.60_20_2" model="l10n.hr.kpd">
             <field name="code">60.20.2</field>
-            <field name="name">Television broadcasting originals</field>
+            <field name="name">Originals of complete television channel programmes</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.60_20"/>
@@ -36722,7 +36822,7 @@
 
         <record id="l10n_hr_kpd.60_20_20" model="l10n.hr.kpd">
             <field name="code">60.20.20</field>
-            <field name="name">Television broadcasting originals</field>
+            <field name="name">Originals of complete television channel programmes</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.60_20_2"/>
@@ -36882,7 +36982,7 @@
 
         <record id="l10n_hr_kpd.K" model="l10n.hr.kpd">
             <field name="code">K</field>
-            <field name="name">TELECOMMUNICATION, COMPUTER PROGRAMMING, CONSULTING AND OTHER INFORMATION SERVICES</field>
+            <field name="name">TELECOMMUNICATION, COMPUTER PROGRAMMING, CONSULTING, COMPUTING INFRASTRUCTURE AND OTHER INFORMATION SERVICES</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">1</field>
         </record>
@@ -37121,7 +37221,7 @@
 
         <record id="l10n_hr_kpd.61_10_9" model="l10n.hr.kpd">
             <field name="code">61.10.9</field>
-            <field name="name">Satellite telecommunication services, except home programme distribution services via satellite</field>
+            <field name="name">Satellite telecommunication services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.61_10"/>
@@ -37129,7 +37229,7 @@
 
         <record id="l10n_hr_kpd.61_10_90" model="l10n.hr.kpd">
             <field name="code">61.10.90</field>
-            <field name="name">Satellite telecommunication services, except home programme distribution services via satellite</field>
+            <field name="name">Satellite telecommunication services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.61_10_9"/>
@@ -37489,7 +37589,7 @@
 
         <record id="l10n_hr_kpd.63_10_2" model="l10n.hr.kpd">
             <field name="code">63.10.2</field>
-            <field name="name">Advertising space or time on the internet</field>
+            <field name="name">Crypto assets without corresponding liability and issuing services thereof</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.63_10"/>
@@ -37499,6 +37599,23 @@
             <field name="code">63.10.20</field>
             <field name="name">Advertising space or time on the internet</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.63_10_2"/>
+        </record>
+
+        <record id="l10n_hr_kpd.63_10_21" model="l10n.hr.kpd">
+            <field name="code">63.10.21</field>
+            <field name="name">Crypto assets without corresponding liability</field>
+            <field name="date_start">2027-01-01</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.63_10_2"/>
+        </record>
+
+        <record id="l10n_hr_kpd.63_10_22" model="l10n.hr.kpd">
+            <field name="code">63.10.22</field>
+            <field name="name">Issuing services of crypto assets without a corresponding liability</field>
+            <field name="date_start">2027-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.63_10_2"/>
         </record>
@@ -37507,6 +37624,7 @@
             <field name="code">63.10.3</field>
             <field name="name">Crypto assets without corresponding liability and issuing services thereof</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.63_10"/>
         </record>
@@ -37515,6 +37633,7 @@
             <field name="code">63.10.31</field>
             <field name="name">Crypto assets without corresponding liability</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.63_10_3"/>
         </record>
@@ -37523,6 +37642,7 @@
             <field name="code">63.10.32</field>
             <field name="name">Issuing services of crypto assets without a corresponding liability</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.63_10_3"/>
         </record>
@@ -38048,8 +38168,16 @@
 
         <record id="l10n_hr_kpd.64_99_04" model="l10n.hr.kpd">
             <field name="code">64.99.04</field>
-            <field name="name">Issuing of crypto assets with a corresponding liability</field>
+            <field name="name">Issuing and trading services on own account of crypto assets with a corresponding liability</field>
             <field name="date_start">2025-01-01</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.64_99_0"/>
+        </record>
+
+        <record id="l10n_hr_kpd.64_99_05" model="l10n.hr.kpd">
+            <field name="code">64.99.05</field>
+            <field name="name">Central clearing counterparty services</field>
+            <field name="date_start">2027-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.64_99_0"/>
         </record>
@@ -38560,7 +38688,7 @@
 
         <record id="l10n_hr_kpd.66_11" model="l10n.hr.kpd">
             <field name="code">66.11</field>
-            <field name="name">Services related to the administration of financial markets</field>
+            <field name="name">Services related to the administration of financial markets, other than by central banks</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">4</field>
             <field name="parent_id" ref="l10n_hr_kpd.66_1"/>
@@ -38568,7 +38696,7 @@
 
         <record id="l10n_hr_kpd.66_11_0" model="l10n.hr.kpd">
             <field name="code">66.11.0</field>
-            <field name="name">Services related to the administration of financial markets</field>
+            <field name="name">Services related to the administration of financial markets, other than by central banks</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.66_11"/>
@@ -38584,7 +38712,7 @@
 
         <record id="l10n_hr_kpd.66_11_02" model="l10n.hr.kpd">
             <field name="code">66.11.02</field>
-            <field name="name">Financial market regulatory services</field>
+            <field name="name">Financial market regulatory services other than by central banks</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.66_11_0"/>
@@ -38642,6 +38770,7 @@
             <field name="code">66.12.04</field>
             <field name="name">Exchange services of currency on a fee basis</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.66_12_0"/>
         </record>
@@ -38656,7 +38785,7 @@
 
         <record id="l10n_hr_kpd.66_19_1" model="l10n.hr.kpd">
             <field name="code">66.19.1</field>
-            <field name="name">Processing and clearing services of financial transactions</field>
+            <field name="name">Processing and clearing office services for financial transactions</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.66_19"/>
@@ -38664,7 +38793,7 @@
 
         <record id="l10n_hr_kpd.66_19_11" model="l10n.hr.kpd">
             <field name="code">66.19.11</field>
-            <field name="name">Clearinghouse services</field>
+            <field name="name">Processing services of securities transactions</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.66_19_1"/>
@@ -38672,7 +38801,7 @@
 
         <record id="l10n_hr_kpd.66_19_12" model="l10n.hr.kpd">
             <field name="code">66.19.12</field>
-            <field name="name">Processing services of securities transactions</field>
+            <field name="name">Services of mobile money operators and digital wallets utilising financial information</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.66_19_1"/>
@@ -38680,7 +38809,7 @@
 
         <record id="l10n_hr_kpd.66_19_13" model="l10n.hr.kpd">
             <field name="code">66.19.13</field>
-            <field name="name">Services of mobile money operators and digital wallets utilizing financial information</field>
+            <field name="name">Services related to processing of other financial transactions</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.66_19_1"/>
@@ -38690,6 +38819,7 @@
             <field name="code">66.19.14</field>
             <field name="name">Services related to processing of other financial transactions</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.66_19_1"/>
         </record>
@@ -39201,6 +39331,15 @@
             <field name="code">68.32.04</field>
             <field name="name">Real estate appraisal services on a fee or contract basis</field>
             <field name="date_start">2025-01-01</field>
+            <field name="date_end">2026-12-31</field>
+            <field name="level">6</field>
+            <field name="parent_id" ref="l10n_hr_kpd.68_32_0"/>
+        </record>
+
+        <record id="l10n_hr_kpd.68_32_09" model="l10n.hr.kpd">
+            <field name="code">68.32.09</field>
+            <field name="name">Real estate appraisal and other real estate services on a fee or contract basis n.e.c.</field>
+            <field name="date_start">2027-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.68_32_0"/>
         </record>
@@ -39390,7 +39529,7 @@
 
         <record id="l10n_hr_kpd.69_20_29" model="l10n.hr.kpd">
             <field name="code">69.20.29</field>
-            <field name="name">Other accounting services</field>
+            <field name="name">Accounting services n.e.c.</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.69_20_2"/>
@@ -41893,7 +42032,7 @@
 
         <record id="l10n_hr_kpd.78_20_14" model="l10n.hr.kpd">
             <field name="code">78.20.14</field>
-            <field name="name">Temporary employment agency services of the supply of transport, warehousing, logistics or industrial personnel</field>
+            <field name="name">Temporary employment agency services of the supply of transport, warehousing or logistics personnel</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.78_20_1"/>
@@ -43355,7 +43494,7 @@
 
         <record id="l10n_hr_kpd.85_32_1" model="l10n.hr.kpd">
             <field name="code">85.32.1</field>
-            <field name="name">Technical and vocational lower secondary education services</field>
+            <field name="name">Vocational lower secondary education services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.85_32"/>
@@ -43363,7 +43502,7 @@
 
         <record id="l10n_hr_kpd.85_32_11" model="l10n.hr.kpd">
             <field name="code">85.32.11</field>
-            <field name="name">Online technical and vocational lower secondary education services</field>
+            <field name="name">Online vocational lower secondary education services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.85_32_1"/>
@@ -43371,7 +43510,7 @@
 
         <record id="l10n_hr_kpd.85_32_12" model="l10n.hr.kpd">
             <field name="code">85.32.12</field>
-            <field name="name">Other technical and vocational lower secondary education services</field>
+            <field name="name">Other vocational lower secondary education services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.85_32_1"/>
@@ -43379,7 +43518,7 @@
 
         <record id="l10n_hr_kpd.85_32_2" model="l10n.hr.kpd">
             <field name="code">85.32.2</field>
-            <field name="name">Technical and vocational upper secondary education services</field>
+            <field name="name">Vocational upper secondary education services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">5</field>
             <field name="parent_id" ref="l10n_hr_kpd.85_32"/>
@@ -43387,7 +43526,7 @@
 
         <record id="l10n_hr_kpd.85_32_21" model="l10n.hr.kpd">
             <field name="code">85.32.21</field>
-            <field name="name">Online technical and vocational upper secondary education services</field>
+            <field name="name">Online vocational upper secondary education services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.85_32_2"/>
@@ -43395,7 +43534,7 @@
 
         <record id="l10n_hr_kpd.85_32_22" model="l10n.hr.kpd">
             <field name="code">85.32.22</field>
-            <field name="name">Other technical and vocational upper secondary education services</field>
+            <field name="name">Other vocational upper secondary education services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.85_32_2"/>
@@ -43435,7 +43574,7 @@
 
         <record id="l10n_hr_kpd.85_33_03" model="l10n.hr.kpd">
             <field name="code">85.33.03</field>
-            <field name="name">Online post-secondary non-tertiary technical and vocational education services</field>
+            <field name="name">Online post-secondary non-tertiary vocational education services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.85_33_0"/>
@@ -43443,7 +43582,7 @@
 
         <record id="l10n_hr_kpd.85_33_04" model="l10n.hr.kpd">
             <field name="code">85.33.04</field>
-            <field name="name">Other post-secondary non-tertiary technical and vocational education services</field>
+            <field name="name">Other post-secondary non-tertiary vocational education services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.85_33_0"/>
@@ -45249,7 +45388,7 @@
 
         <record id="l10n_hr_kpd.93_19_01" model="l10n.hr.kpd">
             <field name="code">93.19.01</field>
-            <field name="name">Sports and recreational sports event promotion services</field>
+            <field name="name">Sports and sports event promotion services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.93_19_0"/>
@@ -45265,7 +45404,7 @@
 
         <record id="l10n_hr_kpd.93_19_03" model="l10n.hr.kpd">
             <field name="code">93.19.03</field>
-            <field name="name">Support services related to sports and recreation</field>
+            <field name="name">Support services related to sports</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.93_19_0"/>
@@ -45273,7 +45412,7 @@
 
         <record id="l10n_hr_kpd.93_19_09" model="l10n.hr.kpd">
             <field name="code">93.19.09</field>
-            <field name="name">Other sports and recreational sports services</field>
+            <field name="name">Other sports services n.e.c.</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.93_19_0"/>
@@ -46128,7 +46267,7 @@
 
         <record id="l10n_hr_kpd.96_21" model="l10n.hr.kpd">
             <field name="code">96.21</field>
-            <field name="name">Hairdressing and barber services and human hair, unworked</field>
+            <field name="name">Hairdressing and barber services; human hair, unworked</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">4</field>
             <field name="parent_id" ref="l10n_hr_kpd.96_2"/>
@@ -46392,7 +46531,7 @@
 
         <record id="l10n_hr_kpd.96_99_03" model="l10n.hr.kpd">
             <field name="code">96.99.03</field>
-            <field name="name">Coin-operated machine services</field>
+            <field name="name">Other coin-operated machine services for personal services</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.96_99_0"/>
@@ -46463,7 +46602,7 @@
 
         <record id="l10n_hr_kpd.97_00_03" model="l10n.hr.kpd">
             <field name="code">97.00.03</field>
-            <field name="name">Services of households as employers of domestic personnel providing assistance services of disabled adults, without medical care</field>
+            <field name="name">Services of households as employers of domestic personnel providing assistance services for adults with disabilities, without medical care</field>
             <field name="date_start">2025-01-01</field>
             <field name="level">6</field>
             <field name="parent_id" ref="l10n_hr_kpd.97_00_0"/>

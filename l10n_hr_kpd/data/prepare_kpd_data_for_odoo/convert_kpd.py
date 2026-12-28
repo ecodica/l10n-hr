@@ -31,6 +31,7 @@ def process_input_data(input_filename='kpd_classification_hr.csv'):
             name_hr = row[1].strip()
             name = row[2].strip()
             date_start = row[3].strip()
+            date_end = row[4].strip() if len(row) > 4 else ''
 
             if 'code' in code or 'KPD' in code or not code:
                 continue
@@ -73,6 +74,7 @@ def process_input_data(input_filename='kpd_classification_hr.csv'):
                 'name': name,
                 'name_hr': name_hr,
                 'date_start': date_start,
+                'date_end': date_end,
                 'level': level,
                 'parent_id/id': parent_external_id or ""
             })
@@ -88,7 +90,7 @@ def generate_csv_file(records, output_filename='l10n_hr_kpd_data.csv'):
         Writes the processed records to a CSV file.
     """
     with open(output_filename, 'w', newline='', encoding='utf-8') as outfile:
-        writer = csv.DictWriter(outfile, fieldnames=['id', 'code', 'name', 'date_start', 'level', 'parent_id/id'])
+        writer = csv.DictWriter(outfile, fieldnames=['id', 'code', 'name', 'date_start', 'date_end', 'level', 'parent_id/id'], extrasaction='ignore')
         writer.writeheader()
         writer.writerows(records)
     print(f"\nSuccessfully created CSV file: '{output_filename}'")
@@ -108,6 +110,8 @@ def generate_xml_file(records, output_filename='l10n_hr_kpd_data.xml'):
             outfile.write(f'            <field name="code">{record["code"]}</field>\n')
             outfile.write(f'            <field name="name">{safe_name}</field>\n')
             outfile.write(f'            <field name="date_start">{record["date_start"]}</field>\n')
+            if record['date_end']:
+                outfile.write(f'            <field name="date_end">{record["date_end"]}</field>\n')
             outfile.write(f'            <field name="level">{record["level"]}</field>\n')
 
             if record['parent_id/id']:

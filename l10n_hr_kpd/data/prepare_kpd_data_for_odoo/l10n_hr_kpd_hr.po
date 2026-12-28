@@ -707,7 +707,7 @@ msgstr "Svježe divlje šljive"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.01_24_29
 msgid "Other fresh pome fruits and fresh stone fruits n.e.c."
-msgstr "Ostalo svježe jezgričasto i koštuničavo voće, d. n."
+msgstr "Ostalo svježe jezgričavo i koštuničavo voće, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.01_25
@@ -1527,12 +1527,12 @@ msgstr "Prirodno pluto, sirovo ili jednostavno obrađeno"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.02_30_3
 msgid "Parts of plants, grasses, mosses and lichens suitable for ornamental purposes"
-msgstr "Dijelovi bilja, trave, mahovine i lišaji prikladni za ukrašavanje"
+msgstr "Dijelovi bilja, trave, mahovine i lišajevi prikladni za ukrašavanje"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.02_30_30
 msgid "Parts of plants, grasses, mosses and lichens suitable for ornamental purposes"
-msgstr "Dijelovi bilja, trave, mahovine i lišaji prikladni za ukrašavanje"
+msgstr "Dijelovi bilja, trave, mahovine i lišajevi prikladni za ukrašavanje"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.02_30_4
@@ -1825,6 +1825,11 @@ msgid "Petroleum oils and oils obtained from bituminous minerals, crude"
 msgstr "Nafta i ulja dobivena od bitumenskih minerala, sirova"
             
 #. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.06_10_10
+msgid "Petroleum oils and oils obtained from bituminous minerals, crude"
+msgstr "Nafta i ulja dobivena od bitumenskih minerala, sirova"
+            
+#. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.06_10_11
 msgid "Natural gas condensates"
 msgstr "Kondenzati prirodnog plina"
@@ -1846,23 +1851,23 @@ msgstr "Bitumenski ili uljni škriljevac i katranski pijesak"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.06_2
-msgid "Natural gas, liquefied or in gaseous state"
-msgstr "Prirodni plin, ukapljeni ili u plinovitom stanju"
+msgid "Natural gas, liquefied or in gaseous state; natural gas condensates"
+msgstr "Prirodni plin, ukapljeni ili u plinovitom stanju; kondenzati prirodnog plina"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.06_20
-msgid "Natural gas, liquefied or in gaseous state"
-msgstr "Prirodni plin, ukapljeni ili u plinovitom stanju"
+msgid "Natural gas, liquefied or in gaseous state; natural gas condensates"
+msgstr "Prirodni plin, ukapljeni ili u plinovitom stanju; kondenzati prirodnog plina"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.06_20_0
-msgid "Natural gas, liquefied or in gaseous state"
-msgstr "Prirodni plin, ukapljeni ili u plinovitom stanju"
+msgid "Natural gas, liquefied or in gaseous state; natural gas condensates"
+msgstr "Prirodni plin, ukapljeni ili u plinovitom stanju; kondenzati prirodnog plina"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.06_20_00
-msgid "Natural gas, liquefied or in gaseous state"
-msgstr "Prirodni plin, ukapljeni ili u plinovitom stanju"
+msgid "Natural gas, liquefied or in gaseous state; natural gas condensates"
+msgstr "Prirodni plin, ukapljeni ili u plinovitom stanju; kondenzati prirodnog plina"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.07
@@ -3412,7 +3417,7 @@ msgstr "Makaroni, rezanci, kuskus i slična tjestenina"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.10_73_11
 msgid "Macaroni, noodles and similar farinaceous products"
-msgstr "Makaroni, rezanci, kuskus i slična tjestenina"
+msgstr "Makaroni, rezanci i slična tjestenina"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.10_73_12
@@ -3956,28 +3961,28 @@ msgstr "Podugovarateljski poslovi kao dio proizvodnje vina od grožđa"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.11_03
-msgid "Other fermented beverages (e.g., cider, perry, mead); mixed beverages containing alcohol"
-msgstr "Ostala fermentirana pića (npr. jabukovača, kruškovača, medovina); miješana pića koja sadržavaju alkohol"
+msgid "Other fermented beverages (e.g. cider, perry, mead); mixtures of fermented beverages and mixtures of fermented beverages with non-alcoholic beverages"
+msgstr "Ostala fermentirana pića (npr. jabukovača, kruškovača, medovina); mješavine fermentiranih pića te mješavine fermentiranih i bezalkoholnih pića"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.11_03_1
-msgid "Other fermented beverages (e.g., cider, perry, mead); mixed beverages containing alcohol"
-msgstr "Ostala fermentirana pića (npr. jabukovača, kruškovača, medovina); miješana pića koja sadržavaju alkohol"
+msgid "Other fermented beverages (e.g. cider, perry, mead); mixtures of fermented beverages and mixtures of fermented beverages with non-alcoholic beverages"
+msgstr "Ostala fermentirana pića (npr. jabukovača, kruškovača, medovina); mješavine fermentiranih pića te mješavine fermentiranih i bezalkoholnih pića"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.11_03_10
-msgid "Other fermented beverages (e.g., cider, perry, mead); mixed beverages containing alcohol"
-msgstr "Ostala fermentirana pića (npr. jabukovača, kruškovača, medovina); miješana pića koja sadržavaju alkohol"
+msgid "Other fermented beverages (e.g. cider, perry, mead); mixtures of fermented beverages and mixtures of fermented beverages with non-alcoholic beverages"
+msgstr "Ostala fermentirana pića (npr. jabukovača, kruškovača, medovina); mješavine fermentiranih pića te mješavine fermentiranih i bezalkoholnih pića"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.11_03_9
-msgid "Sub-contracted operations as part of manufacturing of other fermented beverages (e.g., cider, perry, mead); mixed beverages containing alcohol"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje ostalih fermentiranih pića (npr. jabukovača, kruškovača, medovina); miješana pića koja sadržavaju alkohol"
+msgid "Sub-contracted operations as part of manufacturing of other fermented beverages (e.g. cider, perry, mead), mixtures of fermented beverages and mixtures of fermented beverages with non-alcoholic beverages"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje ostalih fermentiranih pića (npr. jabukovače, kruškovače, medovine), mješavine fermentiranih pića te mješavine fermentiranih i bezalkoholnih pića"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.11_03_99
-msgid "Sub-contracted operations as part of manufacturing of other fermented beverages (e.g., cider, perry, mead); mixed beverages containing alcohol"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje ostalih fermentiranih pića (npr. jabukovača, kruškovača, medovina); miješana pića koja sadržavaju alkohol"
+msgid "Sub-contracted operations as part of manufacturing of other fermented beverages (e.g. cider, perry, mead), mixtures of fermented beverages and mixtures of fermented beverages with non-alcoholic beverages"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje ostalih fermentiranih pića (npr. jabukovače, kruškovače, medovine), mješavine fermentiranih pića te mješavine fermentiranih i bezalkoholnih pića"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.11_04
@@ -5366,13 +5371,13 @@ msgstr "Podugovarateljski poslovi kao dio proizvodnje štavljene, obrađene, boj
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.15_12
-msgid "Saddlery and harness; luggage, handbags and the like; other articles of leather"
-msgstr "Sedlarski i remenarski proizvodi; putne torbe, ručne torbe i slično; ostali proizvodi od kože"
+msgid "Luggage, handbags, saddlery and harness of any materials; other articles of leather"
+msgstr "Putne torbe, ručne torbe, sedlarski i remenarski proizvodi od bilo kojeg materijala; ostali proizvodi od kože"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.15_12_1
-msgid "Saddlery and harness; luggage, handbags and the like; other articles of leather"
-msgstr "Sedlarski i remenarski proizvodi; putne torbe, ručne torbe i slično; ostali proizvodi od kože"
+msgid "Luggage, handbags, saddlery and harness of any materials; other articles of leather"
+msgstr "Putne torbe, ručne torbe, sedlarski i remenarski proizvodi od bilo kojeg materijala; ostali proizvodi od kože"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.15_12_11
@@ -5396,13 +5401,13 @@ msgstr "Ostali proizvodi od kože ili umjetne kože, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.15_12_9
-msgid "Sub-contracted operations as part of manufacturing of saddlery and harness; luggage, handbags and the like; other articles of leather"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje sedlarskih i remenarskih proizvoda, putnih i ručnih torbi i sličnog; ostali proizvodi od kože"
+msgid "Sub-contracted operations as part of manufacturing of luggage, handbags, saddlery and harness of any materials and other articles of leather"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje putnih i ručnih torbi, sedlarskih i remenarskih proizvoda od bilo kojeg materijala i ostalih proizvodi od kože"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.15_12_99
-msgid "Sub-contracted operations as part of manufacturing of saddlery and harness; luggage, handbags and the like; other articles of leather"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje sedlarskih i remenarskih proizvoda, putnih i ručnih torbi i sličnog; ostali proizvodi od kože"
+msgid "Sub-contracted operations as part of manufacturing of luggage, handbags, saddlery and harness of any materials and other articles of leather"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje putnih i ručnih torbi, sedlarskih i remenarskih proizvoda od bilo kojeg materijala i ostalih proizvodi od kože"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.15_2
@@ -5496,8 +5501,8 @@ msgstr "Drvo i proizvodi od drva i pluta, osim namještaja; proizvodi od slame i
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.16_1
-msgid "Wood, sawn and planed; processing and finishing services of wood"
-msgstr "Drvo, piljeno i blanjano; usluge obrade i dorade drva"
+msgid "Wood, sawn and planed; processed and finished wood"
+msgstr "Drvo, piljeno i blanjano; obrađeno i dorađeno drvo"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.16_11
@@ -5556,8 +5561,13 @@ msgstr "Drvo u obliku iverja ili sličnih čestica"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.16_11_3
-msgid "Wood in the rough; railway or tramway sleepers (cross-ties) of wood, impregnated or otherwise treated"
-msgstr "Grubo obrađeno drvo; željeznički i tramvajski pragovi (skretnička građa) od drva, impregnirani ili drugačije obrađeni"
+msgid "Other wood, unworked or untreated"
+msgstr "Ostalo drvo, neobrađeno ili netretirano"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.16_11_30
+msgid "Other wood, unworked or untreated"
+msgstr "Ostalo drvo, neobrađeno ili netretirano"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.16_11_31
@@ -5586,8 +5596,8 @@ msgstr "Podugovarateljski poslovi kao dio proizvodnje drva piljenog i blanjanog 
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.16_12
-msgid "Processing and finishing services of wood"
-msgstr "Usluge obrade i dorade drva"
+msgid "Processed and finished wood"
+msgstr "Obrađeno i dorađeno drvo"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.16_12_0
@@ -5598,6 +5608,26 @@ msgstr "Usluge obrade i dorade drva"
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.16_12_00
 msgid "Processing and finishing services of wood"
 msgstr "Usluge obrade i dorade drva"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.16_12_1
+msgid "Processed and finished wood"
+msgstr "Obrađeno i dorađeno drvo"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.16_12_10
+msgid "Processed and finished wood"
+msgstr "Obrađeno i dorađeno drvo"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.16_12_9
+msgid "Sub-contracted operations as part of manufacturing of processed and finished wood"
+msgstr "Podugovarateljski poslovi kao dio obrade i dorade drva"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.16_12_99
+msgid "Sub-contracted operations as part of manufacturing of processed and finished wood"
+msgstr "Podugovarateljski poslovi kao dio obrade i dorade drva"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.16_2
@@ -5921,18 +5951,18 @@ msgstr "Proizvodi od slame, esparta ili drugih pletarskih materijala; košaračk
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.16_28_9
-msgid "Wood and cork, except furniture; straw and plaiting material manufacturing services; sub-contracted operations as part of manufacturing of other products of wood and articles of cork, straw and plaiting materials"
-msgstr "Usluge proizvodnje drva i pluta, osim namještaja, te slame i pletarskih materijala; podugovarateljski poslovi kao dio proizvodnje ostalih proizvoda od drva, proizvoda od pluta, slame i pletarskih materijala"
+msgid "Manufacturing services of other products of wood and articles of cork, straw and plaiting materials except furniture; sub-contracted operations as part of manufacturing of other products of wood and articles of cork, straw and plaiting materials except furniture"
+msgstr "Usluge proizvodnje ostalih proizvoda od drva i pluta, slame i pletarskih materijala, osim namještaja; podugovarateljski poslovi kao dio proizvodnje ostalih proizvoda od drva i pluta, slame i pletarskih materijala, osim namještaja"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.16_28_91
-msgid "Wood and cork, except furniture; straw and plaiting material manufacturing services"
-msgstr "Usluge proizvodnje drva i pluta, osim namještaja, te slame i pletarskih materijala"
+msgid "Manufacturing services of other products of wood and articles of cork, straw and plaiting materials except furniture"
+msgstr "Usluge proizvodnje ostalih proizvoda od drva i pluta, slame i pletarskih materijala, osim namještaja"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.16_28_99
-msgid "Sub-contracted operations as part of manufacturing of other products of wood and articles of cork, straw and plaiting materials"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje ostalih proizvoda od drva i pluta, slame i pletarskih materijala"
+msgid "Sub-contracted operations as part of manufacturing of other products of wood and articles of cork, straw and plaiting materials except furniture"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje ostalih proizvoda od drva i pluta, slame i pletarskih materijala, osim namještaja"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.17
@@ -6231,8 +6261,8 @@ msgstr "Toaletni papir, džepni rupčići, listići za uklanjanje šminke, ručn
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.17_22_12
-msgid "Sanitary towels and tampons, napkins and napkin liners for babies and similar sanitary articles and articles of apparel and clothing accessories, of paper pulp, paper, cellulose wadding or webs of cellulose fibres"
-msgstr "Higijenski ručnici i tamponi, dječje pelene i podlošci za pelene i slični higijenski proizvodi, odjeća i pribor za odjeću od papirnate mase, papira, celulozne vate ili koprene od celuloznih vlakana"
+msgid "Sanitary towels and tampons, napkins and napkin liners and similar sanitary articles and articles of apparel and clothing accessories, of paper pulp, paper, cellulose wadding or webs of cellulose fibres"
+msgstr "Higijenski ručnici i tamponi, pelene i podlošci za pelene i slični higijenski proizvodi, odjeća i pribor za odjeću od papirnate mase, papira, celulozne vate ili koprene od celuloznih vlakana"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.17_22_13
@@ -6617,7 +6647,7 @@ msgstr "Motorni benzin i benzin za zrakoplove"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.19_20_22
 msgid "White spirit"
-msgstr "White spirit („test-benzin”)"
+msgstr "Bijeli špirit"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.19_20_23
@@ -6626,8 +6656,8 @@ msgstr "Goriva za mlazne motore, benzinskog tipa, i kerozin"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.19_20_24
-msgid "Naphtha"
-msgstr "Nafta"
+msgid "Light oils and preparations, of petroleum or bituminous minerals n.e.c."
+msgstr "Laka ulja i proizvodi, od nafte ili bitumenskih minerala, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.19_20_25
@@ -6637,7 +6667,7 @@ msgstr "Plinska ulja"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.19_20_26
 msgid "Medium petroleum oils; other medium preparations"
-msgstr "Srednja nafta; ostali srednji preparati"
+msgstr "Srednja naftna ulja; ostali pripravci srednjih naftnih ulja"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.19_20_27
@@ -8236,13 +8266,13 @@ msgstr "Protektirane pneumatske vanjske gume"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.22_11_9
-msgid "Sub-contracted operations as part of manufacturing of rubber tyres and tubes; retreading and rebuilding of rubber tyres"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje vanjskih i unutarnjih guma (zračnica); protektiranje i obnova vanjskih i unutarnjih guma"
+msgid "Sub-contracted operations as part of manufacturing of rubber tyres and tubes, retreading and rebuilding of rubber tyres"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje vanjskih i unutarnjih guma (zračnica), protektiranje i obnova vanjskih i unutarnjih guma"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.22_11_99
-msgid "Sub-contracted operations as part of manufacturing of rubber tyres and tubes; retreading and rebuilding of rubber tyres"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje vanjskih i unutarnjih guma (zračnica); protektiranje i obnova vanjskih i unutarnjih guma"
+msgid "Sub-contracted operations as part of manufacturing of rubber tyres and tubes, retreading and rebuilding of rubber tyres"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje vanjskih i unutarnjih guma (zračnica), protektiranje i obnova vanjskih i unutarnjih guma"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.22_12
@@ -8481,13 +8511,13 @@ msgstr "Vrata, prozori i njihovi okviri te pragovi za vrata; rolete, kapci i sli
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.22_23_9
-msgid "Sub-contracted operations as part of manufacturing of doors, windows and their frames and thresholds for doors; shutters, blinds and similar articles and parts thereof, of plastics"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje vrata, prozora i njihovih okvira te pragova za vrata; roleta, kapaka i sličnih proizvoda te njihovih dijelova, od plastike"
+msgid "Sub-contracted operations as part of manufacturing of doors, windows and their frames and thresholds for doors, shutters, blinds and similar articles and parts thereof, of plastics"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje vrata, prozora i njihovih okvira te pragova za vrata, roleta, kapaka i sličnih proizvoda te njihovih dijelova, od plastike"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.22_23_99
-msgid "Sub-contracted operations as part of manufacturing of doors, windows and their frames and thresholds for doors; shutters, blinds and similar articles and parts thereof, of plastics"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje vrata, prozora i njihovih okvira te pragova za vrata; roleta, kapaka i sličnih proizvoda te njihovih dijelova, od plastike"
+msgid "Sub-contracted operations as part of manufacturing of doors, windows and their frames and thresholds for doors, shutters, blinds and similar articles and parts thereof, of plastics"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje vrata, prozora i njihovih okvira te pragova za vrata, roleta, kapaka i sličnih proizvoda te njihovih dijelova, od plastike"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.22_24
@@ -9486,8 +9516,8 @@ msgstr "Umjetni korund"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.23_99_19
-msgid "Non-metallic mineral products n.e.c."
-msgstr "Nemetalni mineralni proizvodi, d. n."
+msgid "Other miscellaneous non-metallic mineral products n.e.c."
+msgstr "Ostali raznovrsni nemetalni mineralni proizvodi, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.23_99_9
@@ -9536,8 +9566,8 @@ msgstr "Proizvodi od željeza dobiveni izravnom redukcijom željezne rudače i o
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.24_10_14
-msgid "Granules and powders, of pig iron and spiegeleisen, or steel"
-msgstr "Granule i prah, od sirovog željeza, zrcalnog željeza ili čelika"
+msgid "Granules and powders, of pig iron, spiegeleisen, iron or steel"
+msgstr "Granule i prah od sirovog željeza, zrcalnog željeza, željeza ili čelika"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.24_10_2
@@ -10282,7 +10312,7 @@ msgstr "Nikal, sirovi; međuproizvodi od metalurgije nikla"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.24_45_11
 msgid "Nickel, unwrought"
-msgstr "Nikal, sirovi;"
+msgstr "Nikal, sirovi"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.24_45_12
@@ -10351,13 +10381,13 @@ msgstr "Prirodni uran i njegovi spojevi; legure, disperzije, keramički proizvod
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.24_46_9
-msgid "Sub-contracted operations as part of manufacturing of natural uranium and its compounds; alloys, dispersions, ceramic products and mixtures containing natural uranium or natural uranium compounds"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje prirodnog urana i njegovih spojeva; legura, disperzija, keramičkih proizvoda i mješavina koje sadržavaju prirodni uran ili spojeve prirodnog urana"
+msgid "Sub-contracted operations as part of manufacturing of natural uranium and its compounds and alloys, dispersions, ceramic products and mixtures containing natural uranium or natural uranium compounds"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje prirodnog urana i njegovih spojeva i legura, disperzija, keramičkih proizvoda i mješavina koje sadržavaju prirodni uran ili spojeve prirodnog urana"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.24_46_99
-msgid "Sub-contracted operations as part of manufacturing of natural uranium and its compounds; alloys, dispersions, ceramic products and mixtures containing natural uranium or natural uranium compounds"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje prirodnog urana i njegovih spojeva; legura, disperzija, keramičkih proizvoda i mješavina koje sadržavaju prirodni uran ili spojeve prirodnog urana"
+msgid "Sub-contracted operations as part of manufacturing of natural uranium and its compounds and alloys, dispersions, ceramic products and mixtures containing natural uranium or natural uranium compounds"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje prirodnog urana i njegovih spojeva i legura, disperzija, keramičkih proizvoda i mješavina koje sadržavaju prirodni uran ili spojeve prirodnog urana"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.24_5
@@ -10571,13 +10601,13 @@ msgstr "Cisterne, rezervoari i slične posude od metala"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.25_21
-msgid "Central heating radiators, steam generators and boilers"
-msgstr "Radijatori, parni kotlovi i kotlovi za centralno grijanje"
+msgid "Radiators for central heating; superheated water and vapour generating boilers, auxiliary plant and vapour power units; nuclear reactors"
+msgstr "Radijatori za centralno grijanje; kotlovi za pregrijanu vodu i za proizvodnju vodene pare, pomoćni uređaji i energetske jedinice na vodenu paru; nuklearni reaktori"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.25_21_1
-msgid "Central heating radiators and boilers"
-msgstr "Radijatori i kotlovi za centralno grijanje"
+msgid "Radiators for central heating; superheated water and vapour generating boilers, auxiliary plant and vapour power units"
+msgstr "Radijatori za centralno grijanje; kotlovi za pregrijanu vodu i za proizvodnju vodene pare, pomoćni uređaji i energetske jedinice na vodenu paru"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.25_21_11
@@ -10616,13 +10646,13 @@ msgstr "Dijelovi nuklearnih reaktora, osim separatora izotopa"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.25_21_9
-msgid "Sub-contracted operations as part of manufacturing of central heating radiators, steam generators and boilers"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje radijatora, parnih kotlova i kotlova za centralno grijanje"
+msgid "Sub-contracted operations as part of manufacturing of radiators for central heating, superheated water and vapour generating boilers, auxiliary plant and vapour power units and nuclear reactors"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje radijatora za centralno grijanje, kotlova za pregrijanu vodu i za proizvodnju vodene pare, pomoćnih uređaja i energetskih jedinica na vodenu paru i nuklearnih reaktora"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.25_21_99
-msgid "Sub-contracted operations as part of manufacturing of central heating radiators, steam generators and boilers"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje radijatora, parnih kotlova i kotlova za centralno grijanje"
+msgid "Sub-contracted operations as part of manufacturing of radiators for central heating, superheated water and vapour generating boilers, auxiliary plant and vapour power units and nuclear reactors"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje radijatora za centralno grijanje, kotlova za pregrijanu vodu i za proizvodnju vodene pare, pomoćnih uređaja i energetskih jedinica na vodenu paru i nuklearnih reaktora"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.25_22
@@ -10767,12 +10797,12 @@ msgstr "Usluge prevlačenja metala"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.25_51_01
 msgid "Metallic coating services of metals"
-msgstr "Usluge prevlačenja metalom"
+msgstr "Usluge prevlačenja metala metalom"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.25_51_02
 msgid "Non-metallic coating services of metals"
-msgstr "Usluge prevlačenja nemetalom"
+msgstr "Usluge prevlačenja metala nemetalom"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.25_52
@@ -12537,7 +12567,7 @@ msgstr "Volfram-halogene žarulje s nitima, osim ultraljubičastih i infracrveni
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.27_40_13
 msgid "Other filament lamps of a power ≤ 200 W and for a voltage &gt; 100 V"
-msgstr "Ostale žarulje s nitima, snage ≤ 200 W i za napon &gt; 100 V, d. n."
+msgstr "Ostale žarulje s nitima, snage ≤ 200 W i za napon &gt; 100 V"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.27_40_14
@@ -13381,8 +13411,8 @@ msgstr "Ostala trajna oprema za grijanje kućanstva"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_21_18
-msgid "Parts of ovens, furnaces and permanent household heating equipment"
-msgstr "Dijelovi peći, kamina i trajne opreme za grijanje kućanstva"
+msgid "Parts of ovens, furnaces and permanent household heating equipment, excluding parts for central heating boilers"
+msgstr "Dijelovi peći, kamina i trajne opreme za grijanje kućanstva, osim dijelova kotlova za centralno grijanje"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_21_19
@@ -13586,8 +13616,8 @@ msgstr "Uređaji za klimatizaciju"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_25_13
-msgid "Refrigeration and freezing equipment and reversible heat pumps"
-msgstr "Oprema za hlađenje i zamrzavanje te reverzibilne toplinske crpke"
+msgid "Refrigeration and freezing equipment"
+msgstr "Oprema za hlađenje i zamrzavanje"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_25_14
@@ -13916,8 +13946,8 @@ msgstr "Samoutovarne i samoistovarne prikolice i poluprikolice za poljoprivredu"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_30_7
-msgid "Other agricultural machinery"
-msgstr "Ostali strojevi za poljoprivredu"
+msgid "Other agricultural and forestry machinery"
+msgstr "Ostali strojevi za poljoprivredu i šumarstvo"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_30_71
@@ -13946,8 +13976,8 @@ msgstr "Strojevi za peradarstvo"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_30_79
-msgid "Other agricultural machinery n.e.c."
-msgstr "Ostali strojevi za poljoprivredu, d. n."
+msgid "Other agricultural and forestry machinery n.e.c."
+msgstr "Ostali strojevi za poljoprivredu i šumarstvo, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_30_8
@@ -14016,8 +14046,8 @@ msgstr "Alatni strojevi za čišćenje, oštrenje, brušenje ili drukčiju zavr�
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_41_24
-msgid "Machine tools for planing, sawing, cutting-off or otherwise cutting metal"
-msgstr "Alatni strojevi za blanjanje, piljenje, odsijecanje ili drukčije rezanje metala"
+msgid "Machine tools for planing, sawing, cutting-off and other machine tools working by removing metal"
+msgstr "Alatni strojevi za blanjanje, piljenje, odsijecanje i ostali alatni strojevi za obradu kovina odvajanjem čestica"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_41_3
@@ -14186,8 +14216,8 @@ msgstr "Samokretni buldožeri i angldozeri"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_92_22
-msgid "Self-propelled graders and levellers; motor scrapers"
-msgstr "Samokretni grejderi i ravnjači; motorni strugači (skrejperi)"
+msgid "Self-propelled graders, levellers and scrapers"
+msgstr "Samokretni grejderi, ravnjači i skrejperi"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_92_23
@@ -14296,8 +14326,8 @@ msgstr "Strojevi za proizvodnju vina, jabukovače, voćnih sokova i sličnih nap
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_93_15
-msgid "Non-electric bakery ovens; non-domestic equipment for cooking or heating"
-msgstr "Neelektrične pekarske peći; aparati za kuhanje i grijanje, osim za kućanstvo"
+msgid "Bakery and biscuit ovens and other non-domestic machinery, plant and equipment for making hot drinks or for cooking or heating food"
+msgstr "Pekarske peći i peći za kekse te ostali strojevi, uređaji i oprema, osim za kućanstvo, za pripravu toplih napitaka ili za kuhanje ili grijanje hrane"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_93_16
@@ -14596,8 +14626,8 @@ msgstr "Strojevi i aparati koji se koriste isključivo ili uglavnom za proizvodn
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_99_3
-msgid "Special-purpose machinery n.e.c."
-msgstr "Strojevi za posebne namjene, d. n."
+msgid "Other miscellaneous special-purpose machinery n.e.c."
+msgstr "Ostali raznovrsni strojevi za posebne namjene, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.28_99_31
@@ -14871,13 +14901,13 @@ msgstr "Usluge opremanja vozila za stanovanje ili kampiranje i mobilnih kuća"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.29_20_9
-msgid "Sub-contracted operations as part of manufacturing of bodies and coachwork for motor vehicles; trailers and semi-trailers"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje karoserija za motorna vozila; prikolice i poluprikolice"
+msgid "Sub-contracted operations as part of manufacturing of bodies and coachwork for motor vehicles, trailers and semi-trailers"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje karoserija za motorna vozila, prikolice i poluprikolice"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.29_20_99
-msgid "Sub-contracted operations as part of manufacturing of bodies and coachwork for motor vehicles; trailers and semi-trailers"
-msgstr "Podugovarateljski poslovi kao dio proizvodnje karoserija za motorna vozila; prikolice i poluprikolice"
+msgid "Sub-contracted operations as part of manufacturing of bodies and coachwork for motor vehicles, trailers and semi-trailers"
+msgstr "Podugovarateljski poslovi kao dio proizvodnje karoserija za motorna vozila, prikolice i poluprikolice"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.29_3
@@ -16246,8 +16276,8 @@ msgstr "Olovke, krejoni, mine za olovke, pastele, ugljen za crtanje, krede za pi
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.32_99_16
-msgid "Slates and boards; date, sealing or numbering stamps and the like; typewriter or similar ribbons; ink-pads"
-msgstr "Pločice i ploče za pisanje i crtanje; datumari, žigovi, numeratori i slično; vrpce za pisaće strojeve i slične vrpce; jastučići za žigove na tintu"
+msgid "Date, sealing or numbering stamps and the like; typewriter or similar ribbons; ink-pads"
+msgstr "Datumari, žigovi ili numeratori i slično; vrpce za pisaće strojeve ili slične vrpce; jastučići za žigove na tintu"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.32_99_2
@@ -16931,8 +16961,8 @@ msgstr "Proizvedeni plin, za opskrbu energijom"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.35_21_01
-msgid "Manufactured gas from conventional sources, for energy supply"
-msgstr "Plin dobiven iz konvencionalnih izvora, za opskrbu energijom"
+msgid "Manufactured gas from non-renewable sources, for energy supply"
+msgstr "Plin dobiven iz neobnovljivih izvora, za opskrbu energijom"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.35_21_02
@@ -18367,17 +18397,17 @@ msgstr "Završni građevinski radovi"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.43_31
 msgid "Plastering works"
-msgstr "Fasadni i štukaturni radovi"
+msgstr "Fasadni i štukaturski radovi"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.43_31_0
 msgid "Plastering works"
-msgstr "Fasadni i štukaturni radovi"
+msgstr "Fasadni i štukaturski radovi"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.43_31_00
 msgid "Plastering works"
-msgstr "Fasadni i štukaturni radovi"
+msgstr "Fasadni i štukaturski radovi"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.43_32
@@ -18701,8 +18731,8 @@ msgstr "Usluge trgovine na veliko, uz naplatu ili na osnovi ugovora, cvijećem i
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_11_09
-msgid "Wholesale trade services on a fee or contract basis of agricultural raw materials, live animals, textile raw materials and semi-finished goods n.e.c."
-msgstr "Usluge trgovine na veliko, uz naplatu ili na osnovi ugovora, poljoprivrednim sirovinama, živim životinjama, tekstilnim sirovinama i poluproizvodima, d. n."
+msgid "Wholesale trade services on a fee or contract basis of agricultural raw materials, textile raw materials and semi-finished goods n.e.c."
+msgstr "Usluge trgovine na veliko, uz naplatu ili na osnovi ugovora, poljoprivrednim sirovinama, tekstilnim sirovinama i poluproizvodima, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_12
@@ -18900,6 +18930,11 @@ msgid "Wholesale trade services on a fee or contract basis of games and toys, sp
 msgstr "Usluge trgovine na veliko, uz naplatu ili na osnovi ugovora, igračkama, sportskom opremom, biciklima, knjigama, novinama, časopisima, papirnatom robom i pisaćim priborom, glazbenim instrumentima, satovima, nakitom te fotografskom i optičkom opremom"
             
 #. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.46_18_29
+msgid "Wholesale trade services on a fee or contract basis of other miscellaneous particular products n.e.c."
+msgstr "Usluge trgovine na veliko, uz naplatu ili na osnovi ugovora, ostalim raznovrsnim određenim proizvodima, d. n."
+            
+#. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_19
 msgid "Wholesale trade services on a fee or contract basis of non-specialised goods"
 msgstr "Usluge trgovine na veliko, uz naplatu ili na osnovi ugovora, nespecijaliziranim proizvodima"
@@ -18948,6 +18983,11 @@ msgstr "Usluge trgovine na veliko uljanim sjemenjem i plodovima"
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_21_14
 msgid "Wholesale trade services of animal feeds"
 msgstr "Usluge trgovine na veliko stočnom hranom"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.46_21_19
+msgid "Wholesale trade services of agricultural raw materials n.e.c."
+msgstr "Usluge trgovine na veliko poljoprivrednim sirovinama, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_21_2
@@ -19391,8 +19431,8 @@ msgstr "Usluge trgovine na veliko ostalim proizvodima za kućanstvo"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_49_1
-msgid "Wholesale trade services of cutlery and domestic metal ware, wickerwork, cork goods and other household articles"
-msgstr "Usluge trgovine na veliko priborom za jelo i metalnim proizvodima za kućanstvo, pletarskim i plutenim proizvodima te ostalim proizvodima za kućanstvo"
+msgid "Wholesale trade services of other household articles"
+msgstr "Usluge trgovine na veliko ostalim proizvodima za kućanstvo"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_49_11
@@ -19411,8 +19451,8 @@ msgstr "Usluge trgovine na veliko snimljenim zvučnim zapisima i videozapisima"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_49_19
-msgid "Wholesale trade services of cutlery and domestic metal ware, wickerwork, cork goods and other household articles n.e.c."
-msgstr "Usluge trgovine na veliko priborom za jelo i metalnim proizvodima za kućanstvo, pletarskim i plutenim proizvodima te ostalim proizvodima za kućanstvo, d. n."
+msgid "Wholesale trade services of other household articles n.e.c."
+msgstr "Usluge trgovine na veliko ostalim proizvodima za kućanstvo, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_49_2
@@ -19817,7 +19857,7 @@ msgstr "Usluge trgovine na veliko ravnim staklom"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_83_06
 msgid "Wholesale trade services of other construction material"
-msgstr "Usluge trgovine na veliko građevinskim materijalom"
+msgstr "Usluge trgovine na veliko ostalim građevinskim materijalom"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_83_07
@@ -19827,7 +19867,7 @@ msgstr "Usluge trgovine na veliko vratima i prozorima, od bilo kojeg materijala"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_83_08
 msgid "Wholesale trade services of wallpaper"
-msgstr "Usluge trgovine na veliko tapetama"
+msgstr "Usluge trgovine na veliko zidnim oblogama"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.46_83_09
@@ -20222,7 +20262,7 @@ msgstr "Usluge trgovine na malo ravnim staklom"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.47_52_04
 msgid "Retail sale services of lawn and garden equipment"
-msgstr "Usluge trgovine na malo vrtlarskim strojevima"
+msgstr "Usluge trgovine na malo vrtnom opremom"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.47_52_05
@@ -20246,8 +20286,8 @@ msgstr "Usluge trgovine na malo strojevima i opremom"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.47_52_09
-msgid "Retail sale services of hardware, building materials, paints and glass n.e.c."
-msgstr "Usluge trgovine na malo željeznom robom, građevinskim materijalom, bojama i staklom, d. n."
+msgid "Retail sale services of building materials n.e.c."
+msgstr "Usluge trgovine na malo građevinskim materijalom, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.47_53
@@ -21006,8 +21046,8 @@ msgstr "Usluge cestovnog prijevoza robe"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.49_41_1
-msgid "Road transport services"
-msgstr "Usluge cestovnog prijevoza"
+msgid "Road transport services of goods"
+msgstr "Usluge cestovnog prijevoza robe"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.49_41_11
@@ -22151,8 +22191,8 @@ msgstr "Tiskane knjige, brošure, leci i slično"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_11_11
-msgid "Printed educational books"
-msgstr "Tiskane obrazovne knjige"
+msgid "Printed educational, professional, technical and scholarly books"
+msgstr "Tiskane obrazovne, stručne, tehničke i znanstvene knjige"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_11_12
@@ -22391,13 +22431,13 @@ msgstr "Ostali internetski sadržaji, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_19_3
-msgid "Licensing services of other printed matter"
-msgstr "Usluge upravljanja autorskim pravima na ostale tiskane materijale"
+msgid "Licensing services for other printed matter and for other online content, other than directories and mailing lists"
+msgstr "Usluge upravljanja autorskim pravima na ostale tiskane materijale i ostale internetske sadržaje, osim imenika i popisa adresa"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_19_30
-msgid "Licensing services of other printed matter"
-msgstr "Usluge upravljanja autorskim pravima na ostale tiskane materijale"
+msgid "Licensing services for other printed matter and for other online content, other than directories and mailing lists"
+msgstr "Usluge upravljanja autorskim pravima na ostale tiskane materijale i ostale internetske sadržaje, osim imenika i popisa adresa"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_19_4
@@ -22501,23 +22541,23 @@ msgstr "Usluge upravljanja autorskim pravima na računalne igre"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_21_41
-msgid "Licensing services of the right to use computer games"
-msgstr "Usluge upravljanja autorskim pravima na korištenje računalnih igara"
+msgid "Licensing services for the right to reproduce, distribute or use computer games"
+msgstr "Usluge upravljanja autorskim pravima na umnožavanje, distribuciju i korištenje računalnih igara"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_21_42
-msgid "Licensing right to reproduce or possibility to add own content or to transform computer games"
-msgstr "Autorsko pravo na umnožavanje ili mogućnost dodavanja vlastitog sadržaja ili izmjene računalnih igara"
+msgid "Licensing services for the right to do or to authorise adaptation, arrangement or any other alteration of computer games"
+msgstr "Usluge upravljanja autorskim pravima na provođenje ili odobravanje prilagodbe, uređivanja ili bilo koje druge izmjene računalnih igara"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_21_5
-msgid "Intermediation services of software publishing"
-msgstr "Usluge posredovanja u izdavanju softvera"
+msgid "Intermediation services for publishing of computer games"
+msgstr "Usluge posredovanja u izdavanju računalnih igara"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_21_50
-msgid "Intermediation services of software publishing"
-msgstr "Usluge posredovanja u izdavanju softvera"
+msgid "Intermediation services for publishing of computer games"
+msgstr "Usluge posredovanja u izdavanju računalnih igara"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_29
@@ -22616,13 +22656,23 @@ msgstr "Usluge upravljanja autorskim pravima na računalni softver, osim računa
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_29_41
-msgid "Licensing services of the right to use software other than computer games"
-msgstr "Usluge upravljanja autorskim pravima na korištenje softvera, osim računalnih igara"
+msgid "Licensing services for the right to reproduce, distribute or use computer software other than computer games"
+msgstr "Usluge upravljanja autorskim pravima na umnožavanje, distribuciju i korištenje računalnog softvera, osim računalnih igara"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.58_29_42
-msgid "Licensing right to reproduce or possibility to add own content or to transform computer software other than computer games"
-msgstr "Autorsko pravo na umnožavanje ili mogućnost dodavanja vlastitog sadržaja ili preinake računalog softvera, osim računalnih igara"
+msgid "Licensing services for the right to do or to authorise adaptation, arrangement or any other alteration of computer software other than computer games"
+msgstr "Usluge upravljanja autorskim pravima na provođenje ili odobravanje prilagodbe, uređivanja ili bilo koje druge izmjene računalnog softvera, osim računalnih igara"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.58_29_5
+msgid "Intermediation services for other software publishing"
+msgstr "Usluge posredovanja u izdavanju ostalog softvera"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.58_29_50
+msgid "Intermediation services for other software publishing"
+msgstr "Usluge posredovanja u izdavanju ostalog softvera"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.59
@@ -22950,6 +23000,11 @@ msgid "Television programming and broadcasting services"
 msgstr "Usluge emitiranja televizijskog programa"
             
 #. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.60_20_10
+msgid "Television programming and broadcasting services"
+msgstr "Usluge emitiranja televizijskog programa"
+            
+#. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.60_20_11
 msgid "Linear television programming and broadcasting services"
 msgstr "Usluge emitiranja linearnog televizijskog programa"
@@ -22966,13 +23021,13 @@ msgstr "Ostale usluge videa na zahtjev"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.60_20_2
-msgid "Television broadcasting originals"
-msgstr "Originalni televizijski programi"
+msgid "Originals of complete television channel programmes"
+msgstr "Originalni cjeloviti programi televizijskih kanala"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.60_20_20
-msgid "Television broadcasting originals"
-msgstr "Originalni televizijski programi"
+msgid "Originals of complete television channel programmes"
+msgstr "Originalni cjeloviti programi televizijskih kanala"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.60_20_3
@@ -23071,8 +23126,8 @@ msgstr "Ostale usluge distribucije sadržaja, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.K
-msgid "TELECOMMUNICATION, COMPUTER PROGRAMMING, CONSULTING AND OTHER INFORMATION SERVICES"
-msgstr "TELEKOMUNIKACIJE, RAČUNALNO PROGRAMIRANJE, SAVJETOVANJE I OSTALE INFORMACIJSKE USLUGE"
+msgid "TELECOMMUNICATION, COMPUTER PROGRAMMING, CONSULTING, COMPUTING INFRASTRUCTURE AND OTHER INFORMATION SERVICES"
+msgstr "TELEKOMUNIKACIJE, RAČUNALNO PROGRAMIRANJE, SAVJETOVANJE, RAČUNALNA INFRASTRUKTURA I OSTALE INFORMACIJSKE USLUGE"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.61
@@ -23221,13 +23276,13 @@ msgstr "Ostale internetske usluge putem bežičnih telekomunikacijskih mreža"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.61_10_9
-msgid "Satellite telecommunication services, except home programme distribution services via satellite"
-msgstr "Usluge satelitskih telekomunikacija, osim usluga distribucije programa kućanstvima putem satelita"
+msgid "Satellite telecommunication services"
+msgstr "Usluge satelitskih telekomunikacija"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.61_10_90
-msgid "Satellite telecommunication services, except home programme distribution services via satellite"
-msgstr "Usluge satelitskih telekomunikacija, osim usluga distribucije programa kućanstvima putem satelita"
+msgid "Satellite telecommunication services"
+msgstr "Usluge satelitskih telekomunikacija"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.61_2
@@ -23451,13 +23506,23 @@ msgstr "Ostale usluge poslužitelja i ostale usluge povezane s IT infrastrukturo
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.63_10_2
-msgid "Advertising space or time on the internet"
-msgstr "Promidžbeni prostor i vrijeme na internetu"
+msgid "Crypto assets without corresponding liability and issuing services thereof"
+msgstr "Kriptoimovina bez odgovarajuće odgovornosti i usluge njezina izdavanja"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.63_10_20
 msgid "Advertising space or time on the internet"
 msgstr "Promidžbeni prostor i vrijeme na internetu"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.63_10_21
+msgid "Crypto assets without corresponding liability"
+msgstr "Kriptoimovina bez odgovarajuće odgovornosti"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.63_10_22
+msgid "Issuing services of crypto assets without a corresponding liability"
+msgstr "Usluge izdavanja kriptoimovine bez odgovarajuće odgovornosti"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.63_10_3
@@ -23801,8 +23866,13 @@ msgstr "Devizne konverzije za vlastiti račun"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.64_99_04
-msgid "Issuing of crypto assets with a corresponding liability"
-msgstr "Izdavanje kriptoimovine uz odgovarajuću odgovornost"
+msgid "Issuing and trading services on own account of crypto assets with a corresponding liability"
+msgstr "Usluge izdavanja i trgovanja kriptoimovinom za vlastiti račun uz odgovarajuću odgovornost"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.64_99_05
+msgid "Central clearing counterparty services"
+msgstr "Usluge središnje klirinške druge ugovorne strane"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.64_99_09
@@ -24121,13 +24191,13 @@ msgstr "Pomoćne usluge za financijske usluge, osim osiguranja i mirovinskih fon
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.66_11
-msgid "Services related to the administration of financial markets"
-msgstr "Usluge povezane s upravljanjem financijskim tržištima"
+msgid "Services related to the administration of financial markets, other than by central banks"
+msgstr "Usluge povezane s upravljanjem financijskim tržištima, osim usluga središnjih banaka"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.66_11_0
-msgid "Services related to the administration of financial markets"
-msgstr "Usluge povezane s upravljanjem financijskim tržištima"
+msgid "Services related to the administration of financial markets, other than by central banks"
+msgstr "Usluge povezane s upravljanjem financijskim tržištima, osim usluga središnjih banaka"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.66_11_01
@@ -24136,8 +24206,8 @@ msgstr "Usluge povezane s poslovanjem financijskih tržišta"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.66_11_02
-msgid "Financial market regulatory services"
-msgstr "Usluge povezane s regulacijom financijskih tržišta"
+msgid "Financial market regulatory services other than by central banks"
+msgstr "Usluge povezane s regulacijom financijskih tržišta, osim usluga središnjih banaka"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.66_11_09
@@ -24181,23 +24251,23 @@ msgstr "Ostale pomoćne usluge za financijske usluge, osim osiguranja i mirovins
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.66_19_1
-msgid "Processing and clearing services of financial transactions"
-msgstr "Usluge obrade i izvršenja financijskih transakcija"
+msgid "Processing and clearing office services for financial transactions"
+msgstr "Usluge obrade i poravnanja financijskih transakcija"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.66_19_11
-msgid "Clearinghouse services"
-msgstr "Usluge klirinških kuća"
-            
-#. module: l10n_hr_kpd
-#: model:l10n.hr.kpd,name:l10n_hr_kpd.66_19_12
 msgid "Processing services of securities transactions"
 msgstr "Usluge obrade transakcija vrijednosnim papirima"
             
 #. module: l10n_hr_kpd
-#: model:l10n.hr.kpd,name:l10n_hr_kpd.66_19_13
-msgid "Services of mobile money operators and digital wallets utilizing financial information"
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.66_19_12
+msgid "Services of mobile money operators and digital wallets utilising financial information"
 msgstr "Mobilna plaćanja i digitalne lisnice uz korištenje financijskih informacija"
+            
+#. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.66_19_13
+msgid "Services related to processing of other financial transactions"
+msgstr "Usluge povezane s obradom drugih financijskih transakcija"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.66_19_14
@@ -24382,27 +24452,27 @@ msgstr "Usluge kupnje i prodaje vlastitih nekretnina"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.68_11_01
 msgid "Residential buildings and associated land sales or purchases services"
-msgstr "Usluge prodaje i kupnje stambenih zgrada sa zemljištem"
+msgstr "Usluge prodaje i kupnje vlastitih stambenih zgrada i pripadajućeg zemljišta"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.68_11_02
 msgid "Time-share properties sales or purchases services"
-msgstr "Usluge prodaje i kupnje time-share imovine"
+msgstr "Usluge prodaje i kupnje vlastite time-share imovine"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.68_11_03
 msgid "Residential vacant land sales or purchases services"
-msgstr "Usluge prodaje i kupnje nenastanjenog zemljišta za gradnju stambenih zgrada"
+msgstr "Usluge prodaje i kupnje vlastitog neizgrađenog zemljišta za stambenu izgradnju"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.68_11_04
 msgid "Non-residential buildings and associated land sales or purchases services"
-msgstr "Usluge prodaje i kupnje nestambenih zgrada sa zemljištem"
+msgstr "Usluge prodaje i kupnje nestambenih zgrada i pripadajućeg zemljišta"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.68_11_05
 msgid "Non-residential vacant land sales or purchases services"
-msgstr "Usluge prodaje i kupnje nenastanjenog zemljišta za gradnju nestambenih zgrada"
+msgstr "Usluge prodaje i kupnje ostalog vlastitog neizgrađenog zemljišta"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.68_12
@@ -24525,6 +24595,11 @@ msgid "Real estate appraisal services on a fee or contract basis"
 msgstr "Usluge procjene nekretnina uz naplatu ili na osnovi ugovora"
             
 #. module: l10n_hr_kpd
+#: model:l10n.hr.kpd,name:l10n_hr_kpd.68_32_09
+msgid "Real estate appraisal and other real estate services on a fee or contract basis n.e.c."
+msgstr "Usluge procjene nekretnina i ostale usluge povezane s poslovanjem nekretninama uz naplatu ili na osnovi ugovora, d. n."
+            
+#. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.N
 msgid "PROFESSIONAL, SCIENTIFIC AND TECHNICAL SERVICES"
 msgstr "STRUČNE, ZNANSTVENE I TEHNIČKE USLUGE"
@@ -24641,8 +24716,8 @@ msgstr "Usluge obračunavanja plaća"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.69_20_29
-msgid "Other accounting services"
-msgstr "Ostale računovodstvene usluge"
+msgid "Accounting services n.e.c."
+msgstr "Računovodstvene usluge, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.69_20_3
@@ -26206,8 +26281,8 @@ msgstr "Usluge agencija za privremeno zapošljavanje komercijalnog i trgovačkog
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.78_20_14
-msgid "Temporary employment agency services of the supply of transport, warehousing, logistics or industrial personnel"
-msgstr "Usluge agencija za privremeno zapošljavanje osoblja u djelatnostima prijevoza, skladištenja, logistike i industrijske proizvodnje"
+msgid "Temporary employment agency services of the supply of transport, warehousing or logistics personnel"
+msgstr "Usluge agencija za privremeno zapošljavanje osoblja u djelatnostima prijevoza, skladištenja i logistike"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.78_20_15
@@ -27121,33 +27196,33 @@ msgstr "Usluge srednjoškolskog strukovnog obrazovanja"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_32_1
-msgid "Technical and vocational lower secondary education services"
-msgstr "Usluge nižeg tehničkog i strukovnog srednjoškolskog obrazovanja"
+msgid "Vocational lower secondary education services"
+msgstr "Usluge nižeg srednjoškolskog strukovnog obrazovanja"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_32_11
-msgid "Online technical and vocational lower secondary education services"
-msgstr "Usluge nižeg tehničkog i strukovnog srednjoškolskog obrazovanja putem interneta"
+msgid "Online vocational lower secondary education services"
+msgstr "Usluge nižeg srednjoškolskog strukovnog obrazovanja putem interneta"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_32_12
-msgid "Other technical and vocational lower secondary education services"
-msgstr "Usluge ostalog nižeg tehničkog i strukovnog srednjoškolskog obrazovanja"
+msgid "Other vocational lower secondary education services"
+msgstr "Usluge ostalog nižeg srednjoškolskog strukovnog obrazovanja"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_32_2
-msgid "Technical and vocational upper secondary education services"
-msgstr "Usluge višeg tehničkog i strukovnog srednjoškolskog obrazovanja"
+msgid "Vocational upper secondary education services"
+msgstr "Usluge višeg srednjoškolskog strukovnog obrazovanja"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_32_21
-msgid "Online technical and vocational upper secondary education services"
-msgstr "Usluge višeg tehničkog i strukovnog srednjoškolskog obrazovanja putem interneta"
+msgid "Online vocational upper secondary education services"
+msgstr "Usluge višeg srednjoškolskog strukovnog obrazovanja putem interneta"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_32_22
-msgid "Other technical and vocational upper secondary education services"
-msgstr "Usluge ostalog višeg tehničkog i strukovnog srednjoškolskog obrazovanja"
+msgid "Other vocational upper secondary education services"
+msgstr "Usluge ostalog višeg srednjoškolskog strukovnog obrazovanja"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_33
@@ -27171,13 +27246,13 @@ msgstr "Usluge ostalog općeg obrazovanja nakon srednjoškolskog koje nije visok
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_33_03
-msgid "Online post-secondary non-tertiary technical and vocational education services"
-msgstr "Usluge tehničkog i strukovnog obrazovanja nakon srednjoškolskog koje nije visoko putem interneta"
+msgid "Online post-secondary non-tertiary vocational education services"
+msgstr "Usluge strukovnog obrazovanja nakon srednjoškolskog koje nije visoko putem interneta"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_33_04
-msgid "Other post-secondary non-tertiary technical and vocational education services"
-msgstr "Usluge ostalog tehničkog i strukovnog obrazovanja nakon srednjoškolskog koje nije visoko putem interneta"
+msgid "Other post-secondary non-tertiary vocational education services"
+msgstr "Usluge ostalog strukovnog obrazovanja nakon srednjoškolskog koje nije visoko"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_4
@@ -27292,7 +27367,7 @@ msgstr "Usluge glazbenih škola i glazbenih učitelja"
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_52_03
 msgid "Fine arts schools and arts instruction services"
-msgstr "Usluge škola likovne umjetnosti i podučavanja umjetnosti"
+msgstr "Usluge škola likovne umjetnosti i poučavanja umjetnosti"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.85_52_04
@@ -28306,8 +28381,8 @@ msgstr "Ostale sportske usluge"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.93_19_01
-msgid "Sports and recreational sports event promotion services"
-msgstr "Usluge promidžbe sportskih i sportsko-rekreacijskih događaja"
+msgid "Sports and sports event promotion services"
+msgstr "Usluge promidžbe sporta i sportskih događanja"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.93_19_02
@@ -28316,13 +28391,13 @@ msgstr "Usluge samostalnih sportaša"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.93_19_03
-msgid "Support services related to sports and recreation"
-msgstr "Pomoćne usluge u vezi sa sportom i rekreacijom"
+msgid "Support services related to sports"
+msgstr "Pomoćne usluge povezane sa sportom"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.93_19_09
-msgid "Other sports and recreational sports services"
-msgstr "Ostale sportske i sportsko-rekreacijske usluge"
+msgid "Other sports services n.e.c."
+msgstr "Ostale sportske usluge, d. n."
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.93_2
@@ -28856,8 +28931,8 @@ msgstr "Usluge frizerskih salona, salona za uljepšavanje, dnevnih spa tretmana 
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.96_21
-msgid "Hairdressing and barber services and human hair, unworked"
-msgstr "Frizerske i brijačke usluge te ljudska kosa, neobrađena"
+msgid "Hairdressing and barber services; human hair, unworked"
+msgstr "Frizerske i brijačke usluge; ljudska kosa, neobrađena"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.96_21_1
@@ -29021,8 +29096,8 @@ msgstr "Usluge pratnje"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.96_99_03
-msgid "Coin-operated machine services"
-msgstr "Usluge automata na kovanice"
+msgid "Other coin-operated machine services for personal services"
+msgstr "Ostale usluge automata na kovanice za osobne usluge"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.96_99_09
@@ -29066,8 +29141,8 @@ msgstr "Usluge kućanstava koja zapošljavaju osoblje za pružanje pomoći stari
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.97_00_03
-msgid "Services of households as employers of domestic personnel providing assistance services of disabled adults, without medical care"
-msgstr "Usluge kućanstava koja zapošljavaju osoblje za pružanje pomoći osobama s invaliditetom, bez liječničke skrbi"
+msgid "Services of households as employers of domestic personnel providing assistance services for adults with disabilities, without medical care"
+msgstr "Usluge kućanstava koja zapošljavaju osoblje za pružanje pomoći odraslim osobama s invaliditetom, bez liječničke skrbi"
             
 #. module: l10n_hr_kpd
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.97_00_04

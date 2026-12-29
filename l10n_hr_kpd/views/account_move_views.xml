@@ -6,8 +6,13 @@
         <field name="model">account.move</field>
         <field name="inherit_id" ref="account.view_move_form"/>
         <field name="arch" type="xml">
+            <xpath expr="//field[@name='invoice_line_ids']/list" position="attributes">
+                <attribute name="decoration-danger">l10n_hr_kpd_warning != False</attribute>
+            </xpath>
             <xpath expr="//field[@name='invoice_line_ids']//field[@name='price_total']" position="after">
-                <field name="l10n_hr_kpd_id" optional="hide"/>
+                <field name="l10n_hr_kpd_id" optional="hide" context="{'l10n_hr_kpd_date': l10n_hr_kpd_reference_date}"/>
+                <field name="l10n_hr_kpd_reference_date" column_invisible="True"/>
+                <field name="l10n_hr_kpd_warning" optional="show"/>
             </xpath>
         </field>
     </record>

@@ -61,10 +61,68 @@ class L10nHrKpd(models.Model):
                     _("The KPD code is not properly formatted!")
                 )
 
-    @api.depends('name', 'code')
+    @api.model
+    def _l10n_hr_kpd_to_date(self, value):
+        if not value:
+            return None
+        if isinstance(value, str):
+            return fields.Date.to_date(value)
+        return value
+
+    def _l10n_hr_kpd_reference_date(self):
+        self.ensure_one()
+        context_date = self._l10n_hr_kpd_to_date(self.env.context.get('l10n_hr_kpd_date'))
+        return context_date or fields.Date.context_today(self)
+
+    def _is_valid_on(self, date=None):
+        self.ensure_one()
+        date = self._l10n_hr_kpd_to_date(date) or fields.Date.context_today(self)
+        if self.date_start and date < self.date_start:
+            return False
+        if self.date_end and date > self.date_end:
+            return False
+        return True
+
+    @api.model
+    def _l10n_hr_kpd_valid_domain(self, date=None):
+        date = self._l10n_hr_kpd_to_date(date) or fields.Date.context_today(self)
+        return [
+            ('type', '=', '6'),
+            ('date_start', '<=', date),
+            '|', ('date_end', '=', False), ('date_end', '>=', date),
+        ]
+
+    def _l10n_hr_kpd_validity_warning(self, date=None):
+        self.ensure_one()
+        date = self._l10n_hr_kpd_to_date(date) or fields.Date.context_today(self)
+        if self.date_start and date < self.date_start:
+            return _("KPD %(code)s is not valid yet (valid from %(start)s); invoice date is %(date)s.") % {
+                'code': self.code,
+                'start': fields.Date.to_string(self.date_start),
+                'date': fields.Date.to_string(date),
+            }
+        if self.date_end and date > self.date_end:
+            return _("KPD %(code)s is deprecated (valid until %(end)s); invoice date is %(date)s.") % {
+                'code': self.code,
+                'end': fields.Date.to_string(self.date_end),
+                'date': fields.Date.to_string(date),
+            }
+        return False
+
+    def _l10n_hr_kpd_display_suffix(self):
+        self.ensure_one()
+        date = self._l10n_hr_kpd_reference_date()
+        if self.date_start and date < self.date_start:
+            return _(" (not valid yet - valid from %s)") % fields.Date.to_string(self.date_start)
+        if self.date_end and date > self.date_end:
+            return _(" (deprecated - valid until %s)") % fields.Date.to_string(self.date_end)
+        return ""
+
+    @api.depends('name', 'code', 'date_start', 'date_end')
+    @api.depends_context('l10n_hr_kpd_date')
     def _compute_display_name(self):
         for kpd in self:
-            kpd.display_name = '%s - %s' % (kpd.code, kpd.name)
+            kpd.display_name = '%s - %s%s' % (kpd.code, kpd.name, kpd._l10n_hr_kpd_display_suffix())
 
     @api.model
     def name_search(self, name, args=None, operator="ilike", limit=100):

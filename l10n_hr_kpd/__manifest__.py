@@ -10,7 +10,7 @@
     """,
     "category": "Croatia",
     "images": [],
-    "version": "18.0.1.1.0",
+    "version": "18.0.1.2.0",
     "application": False,
     'author': "Ecodica",
     "license": 'LGPL-3',

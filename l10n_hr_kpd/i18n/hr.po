@@ -29228,4 +29228,59 @@ msgstr "Usluge središnje klirinške druge ugovorne strane"
 #: model:l10n.hr.kpd,name:l10n_hr_kpd.68_32_09
 msgid "Real estate appraisal and other real estate services on a fee or contract basis n.e.c."
 msgstr "Usluge procjene nekretnina i ostale usluge povezane s poslovanjem nekretninama uz naplatu ili na osnovi ugovora, d. n."
-            
+
+#. module: l10n_hr_kpd
+#: model:ir.model.fields,field_description:l10n_hr_kpd.field_account_move_line__l10n_hr_kpd_reference_date
+msgid "KPD Reference Date"
+msgstr "Referentni datum KPD-a"
+
+#. module: l10n_hr_kpd
+#: model:ir.model.fields,field_description:l10n_hr_kpd.field_account_move_line__l10n_hr_kpd_is_valid_on_invoice
+msgid "KPD Valid on Invoice"
+msgstr "KPD valjan na računu"
+
+#. module: l10n_hr_kpd
+#: model:ir.model.fields,field_description:l10n_hr_kpd.field_account_move_line__l10n_hr_kpd_warning
+msgid "KPD Warning"
+msgstr "Upozorenje za KPD"
+
+#. module: l10n_hr_kpd
+#. odoo-python
+#: code:addons/l10n_hr_kpd/models/l10n_hr_kpd.py:0
+#, python-format
+msgid " (not valid yet - valid from %s)"
+msgstr " (još nije valjan - valjan od %s)"
+
+#. module: l10n_hr_kpd
+#. odoo-python
+#: code:addons/l10n_hr_kpd/models/l10n_hr_kpd.py:0
+#, python-format
+msgid " (deprecated - valid until %s)"
+msgstr " (više nije valjan - valjan do %s)"
+
+#. module: l10n_hr_kpd
+#. odoo-python
+#: code:addons/l10n_hr_kpd/models/l10n_hr_kpd.py:0
+#, python-format
+msgid "KPD %(code)s is not valid yet (valid from %(start)s); invoice date is %(date)s."
+msgstr "KPD %(code)s još nije valjan (valjan od %(start)s); datum računa je %(date)s."
+
+#. module: l10n_hr_kpd
+#. odoo-python
+#: code:addons/l10n_hr_kpd/models/l10n_hr_kpd.py:0
+#, python-format
+msgid "KPD %(code)s is deprecated (valid until %(end)s); invoice date is %(date)s."
+msgstr "KPD %(code)s više nije valjan (valjan do %(end)s); datum računa je %(date)s."
+
+#. module: l10n_hr_kpd
+#. odoo-python
+#: code:addons/l10n_hr_kpd/models/account_move_line.py:0
+msgid "Invalid KPD code"
+msgstr "Neispravna KPD oznaka"
+
+#. module: l10n_hr_kpd
+#. odoo-python
+#: code:addons/l10n_hr_kpd/models/account_move.py:0
+#, python-format
+msgid "Cannot post invoice because it contains KPD code(s) not valid for the invoice date %(date)s:\n%(errors)s"
+msgstr "Nije moguće proknjižiti račun jer sadrži KPD oznake koje nisu valjane na datum računa %(date)s:\n%(errors)s"
